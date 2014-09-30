@@ -30,45 +30,21 @@ The following packages should be installed for your Operating System:
 * tar
 You require "root" user access. Run all commands in the installation instructions using root-level permission.
 
-# Download Installation Files
-
-OpenClinica and OpenClinica Web Services run and depend on several external software technologies: the Java Development Kit, the Apache Tomcat Servlet Container, and the PostgreSQL relational database. We have copies of the 
-necessary installers for Java, Tomcat, and PostgreSQL.
-
-* Run the following commands to create the OpenClinica directory on your system and to make it the current directory:
-```bash
-mkdir -p /usr/local/oc/install
-cd /usr/local/oc/install
-```
-
-* Use the links below to download the installation files for your **32/64-bit** operating system:
-
-| Application        | Link          |
-| -------------      |:-------------:|
-| Apache Tomcat 32/64-bit     |https://openclinica.app.box.com/oc-downloads/1/2186656927 |
-| JDK and Postgres 32-bit  | https://openclinica.app.box.com/oc-downloads/1/2186650849      |
-| JDK and Postgres 64-bit  | https://openclinica.app.box.com/oc-downloads/1/2186651363      |
-
-You can also download these packages from their native websites; but these versions may not be explicitly tested to work with OpenClinica:
-
-| Application        | Link          |
-| -------------      |:-------------:|
-| Apache Tomcat      |http://tomcat.apache.org/ |
-| JDK   | http://www.oracle.com/technetwork/java/index.html      |
-| PostgreSQL   | http://www.postgresql.org/      |
-
-* Download the OpenClinica software from the OpenClinica website:  https://community.openclinica.com/project/openclinica. To download the software, you need an OpenClinica community user account, which is free to create; you will be required to log in to the account to download the OpenClinica software.
-
-* After downloading the OpenClinica software, move it to the directory where you downloaded the other software components to:
-`/usr/local/oc/install`
 
 # Install Java
 
 The OpenClinica software is written in the Java programming language, so you must have Java installed on your system in order to run the OpenClinica application.
 
 ```bash
+#Create folder if it doesn't exist
+mkdir -p /usr/local/oc/install
+
 #Change to this folder:
 cd /usr/local/oc/install
+
+#Download jdk into the above folder
+#find the 32-bit version here: https://openclinica.app.box.com/oc-downloads/1/2186650849
+#find the 64-bit version here: https://openclinica.app.box.com/oc-downloads/1/2186651363
 
 #Install Java by running:
 tar -zxvf jdk-7*
@@ -79,3 +55,29 @@ ln -s /usr/local/jdk1* /usr/local/java
 ```
 
 Java is now installed in the correct location.
+
+# Install Tomcat
+
+The OpenClinica software uses the Apache Tomcat Java application server.
+
+```bash
+#Create folder if it doesn't exist
+mkdir -p /usr/local/oc/install
+
+#Change to this folder:
+cd /usr/local/oc/install
+
+#Download tomcat into the above folder
+#find the 32-bit/64-bit version here: https://openclinica.app.box.com/oc-downloads/1/2186656927
+
+#Install Tomcat by running the following:
+tar -zxvf apache-tomcat-*
+mv apache-tomcat-* /usr/local/
+ln -s /usr/local/apache-tomcat-7.0.52 /usr/local/tomcat
+/usr/sbin/adduser tomcat
+
+#Move the web apps provided with Tomcat that are not needed by OpenClinica to another location by running:
+mkdir /usr/local/tomcat/oldwebapps
+mv /usr/local/tomcat/webapps/* /usr/local/tomcat/oldwebapps
+```
+Tomcat is now installed.
