@@ -81,3 +81,38 @@ mkdir /usr/local/tomcat/oldwebapps
 mv /usr/local/tomcat/webapps/* /usr/local/tomcat/oldwebapps
 ```
 Tomcat is now installed.
+
+# Install PostgreSQL Database
+
+The OpenClinica software uses PostgreSQL as an underlying relational database management system. Complete these instructions to install the PostgreSQL database.
+
+```bash
+#Create folder if it doesn't exist
+mkdir -p /usr/local/oc/install
+
+#Change to this folder:
+cd /usr/local/oc/install
+
+#Download postgres into the above folder
+#find the 32-bit version here: https://openclinica.app.box.com/oc-downloads/1/2186650849
+#find the 64-bit version here: https://openclinica.app.box.com/oc-downloads/1/2186651363
+
+
+#Start the PostgreSQL setup by running:
+chmod a+x postgresql-8.4.*
+./postgresql-8.4.* --mode text
+
+#The PostgreSQL Setup Wizard starts.
+```
+| Prompt        | Action          |
+| -------------      |:-------------:|
+| Installation Directory [/opt/PostgreSQL/8.4]     |Press Enter to accept. |
+| Data Directory [/opt/PostgreSQL/8.4/data]  |Press Enter to accept. |
+| Password  | Enter a password for the PostgreSQL database superuser, then press Enter. Record the password because you will need it again in this installation.      |
+| Retype Password  |Type the password again, then press Enter. |
+| Port [5432]  |Press Enter to accept. |
+| Please choose an option [1]  |Press Enter to accept. |
+| Install pl/pgsql in template1 database? [Y/n]  |Type n, then press Enter. |
+| Do you want to continue? [Y/n]  |Press Enter to accept.|
+| Setup has finished installing PostgreSQL on your computer. Stack Builder will attempt to install additional tools [Y/n]  |Type n, then press Enter.|
+PostgreSQL is now installed on your system and will start when you start up your system.
