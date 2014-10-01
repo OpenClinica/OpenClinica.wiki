@@ -171,3 +171,32 @@ unzip OpenClinica-ws.war -d OpenClinica-ws
 cp -rf OpenClinica* /usr/local/tomcat/webapps
 ```
 OpenClinica web services are now deployed for use with the database.
+
+# Set Tomcat to Start
+
+
+```bash
+#To set Tomcat to start automatically on system startup, run the following:
+cp /usr/local/oc/install/OpenClinica-v.x*/install-docs/linux/tomcat /etc/init.d/
+cd /etc/init.d
+chmod a+x /etc/init.d/tomcat
+/sbin/chkconfig --add tomcat #(Note: This command is only for Red Hat Linux. For other operating systems, see the operating system instructions for adding an init script.)
+
+#To stop and start Tomcat manually by issuing commands, run the following:
+/usr/local/tomcat/bin/shutdown.sh (stops Tomcat)
+/usr/local/tomcat/bin/startup.sh (starts Tomcat)
+```
+# Configure the OpenClinica Application
+
+If you followed all the previous instructions exactly, there is only one property in the configuration file, datainfo.properties, that you may need to change in order for OpenClinica to start. There are other properties in the configuration file you will probably want to modify for your system.
+
+* Open the configuration file: /usr/local/tomcat/webapps/OpenClinica/WEB-INF/classes/datainfo.properties
+* Edit values for the properties in the datainfo.properties file. You must change the value for dbPass to the password you selected in Set Up the PostgreSQL Database. Change the values for any other properties, then save the file.
+* Update the filePath parameter to the right value.
+* Run the following commands:
+
+```bash
+chown -R tomcat /usr/local/tomcat/*
+chown -R tomcat /usr/local/apache-*
+```
+* You may also need to configure OpenClinica for internationalization should you wish to utilize OpenClinica in different languages. Also, if you need to use some UTF-8 characters in your application, you may need to modify your default connecter configuration. For more information regarding configuring OpenClinica for internationalization and using UTF-8 characters, please refer to  https://docs.openclinica.com/3.1/technical-documents/openclinica-and-internationalization
