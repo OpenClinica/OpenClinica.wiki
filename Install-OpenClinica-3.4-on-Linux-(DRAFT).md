@@ -116,3 +116,58 @@ chmod a+x postgresql-8.4.*
 | Do you want to continue? [Y/n]  |Press Enter to accept.|
 | Setup has finished installing PostgreSQL on your computer. Stack Builder will attempt to install additional tools [Y/n]  |Type n, then press Enter.|
 PostgreSQL is now installed on your system and will start when you start up your system.
+
+# Set Up the PostgreSQL Database
+
+Complete these instructions to set up the PostgreSQL database. 
+```bash
+#Create the clinica role:
+/opt/PostgreSQL/8.4/bin/psql -U postgres -c "CREATE ROLE clinica LOGIN ENCRYPTED PASSWORD 'clinica' SUPERUSER NOINHERIT NOCREATEDB NOCREATEROLE"
+#Create the database:
+/opt/PostgreSQL/8.4/bin/psql -U postgres -c "CREATE DATABASE openclinica WITH ENCODING='UTF8' OWNER=clinica"
+
+#For added security change the role's password:
+#Run the command below to enter the psql prompt:
+/opt/PostgreSQL/8.4/bin/psql -U postgres
+
+#At the psql prompt enter this command (Replace XXXX with a secure password):
+ALTER USER clinica WITH PASSWORD 'XXXX';
+
+#Exit the psql prompt by running:
+\q
+```
+# Deploying OpenClinica within Tomcat
+
+```bash
+#Create folder if it doesn't exist
+mkdir -p /usr/local/oc/install
+
+#Change to this folder:
+cd /usr/local/oc/install
+
+#Download the OpenClinica software from the OpenClinica website: https://community.openclinica.com/project/openclinica. To download the software, you need an OpenClinica community user account, which is free to create; you will be required to log in to the account to download the OpenClinica software.
+
+#Run the following commands. In the commands, v.x is your version of OpenClinica, e.g. 3.4:
+unzip OpenClinica-v.x*
+cd OpenClinica-v.x*/distribution
+unzip OpenClinica.war -d OpenClinica
+cp -rf OpenClinica* /usr/local/tomcat/webapps
+```
+OpenClinica is now deployed for use with the database.
+# Deploying OpenClinica Web Services within Tomcat
+```bash
+#Create folder if it doesn't exist
+mkdir -p /usr/local/oc/install
+
+#Change to this folder:
+cd /usr/local/oc/install
+
+#Download the OpenClinica Web Services software from the OpenClinica website: https://community.openclinica.com/project/openclinica. To download the software, you need an OpenClinica community user account, which is free to create; you will be required to log in to the account to download the OpenClinica software.
+
+#Run the following commands. In the commands, v.x is your version of OpenClinica, e.g. 3.4:
+unzip OpenClinica-ws-v.x*
+cd OpenClinica-ws-v.x*/distribution
+unzip OpenClinica-ws.war -d OpenClinica-ws
+cp -rf OpenClinica* /usr/local/tomcat/webapps
+```
+OpenClinica web services are now deployed for use with the database.
