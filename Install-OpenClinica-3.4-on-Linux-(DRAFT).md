@@ -190,13 +190,57 @@ chmod a+x /etc/init.d/tomcat
 
 If you followed all the previous instructions exactly, there is only one property in the configuration file, datainfo.properties, that you may need to change in order for OpenClinica to start. There are other properties in the configuration file you will probably want to modify for your system.
 
-* Open the configuration file: /usr/local/tomcat/webapps/OpenClinica/WEB-INF/classes/datainfo.properties
-* Edit values for the properties in the datainfo.properties file. You must change the value for dbPass to the password you selected in Set Up the PostgreSQL Database. Change the values for any other properties, then save the file.
-* Update the filePath parameter to the right value.
-* Run the following commands:
+1. Open the configuration file: /usr/local/tomcat/webapps/OpenClinica/WEB-INF/classes/datainfo.properties
+1. Edit values for the properties in the datainfo.properties file. You must change the value for dbPass to the password you selected in Set Up the PostgreSQL Database. Change the values for any other properties, then save the file.
+1. Update the filePath parameter to the right value.
+1. Run the following commands:
 
 ```bash
 chown -R tomcat /usr/local/tomcat/*
 chown -R tomcat /usr/local/apache-*
 ```
-* You may also need to configure OpenClinica for internationalization should you wish to utilize OpenClinica in different languages. Also, if you need to use some UTF-8 characters in your application, you may need to modify your default connecter configuration. For more information regarding configuring OpenClinica for internationalization and using UTF-8 characters, please refer to  https://docs.openclinica.com/3.1/technical-documents/openclinica-and-internationalization
+You may also need to configure OpenClinica for internationalization should you wish to utilize OpenClinica in different languages. Also, if you need to use some UTF-8 characters in your application, you may need to modify your default connecter configuration. For more information regarding configuring OpenClinica for internationalization and using UTF-8 characters, please refer to  https://docs.openclinica.com/3.1/technical-documents/openclinica-and-internationalization
+
+# Configure the OpenClinica Web Services
+
+If you followed all the previous instructions exactly, there is only one property in the configuration file, datainfo.properties, that you may need to change in order for OpenClinica Web Services to start. There are other properties in the configuration file you will probably want to modify for your system.
+
+Note: Most of the properties are not needed or used for Web Services, see Description of datainfo.properties File for Web Services for more information on what settings are actually used.
+
+1. Open the configuration file: /usr/local/tomcat/webapps/OpenClinica-ws/WEB-INF/classes/datainfo.properties
+1. Edit values for the properties in the datainfo.properties file. You must change all values from Database Configuration section of datainfo.properties file to reflect your settings in datainfo.properties file for OpenClinica application. Change the values for any other properties. 
+1. Run the following commands:
+
+```bash
+chown -R tomcat /usr/local/tomcat/*
+chown -R tomcat /usr/local/apache-*
+```
+
+# Verify Access to OpenClinica
+
+At this point, Java, Tomcat, PostgreSQL, and OpenClinica are installed and set up. Restart the system by running:
+```bash 
+reboot
+```
+Strictly speaking,  rebooting is not necessary but ensures that all the relevant services are setup correctly to start on boot. After the system starts up, access OpenClinica at the following URL:
+```bash
+http://localhost:8080/OpenClinica
+```
+The Log In page should display.To verify your set-up, try to access OpenClinica from another computer by running the same command from that computer, but replace localhost with the server's IP or hostname.
+
+# Verify Access to OpenClinica Web Services
+Access OpenClinica Web Services at the following URL:
+```bash
+http://localhost:8080/OpenClinica-ws
+```
+The Welcome page should display.To verify your set-up, try to access OpenClinica Web Services from another computer by running the same command from that computer, but replace localhost with the server's IP or hostname.
+
+# Configure Tomcat to Use HTTPS
+OpenClinica strongly recommends securing the Tomcat application server using a Secure Socket Layer protocol (SSL). SSL is a data transport encryption technology used to make secure https:// connections. SSL requires a third-party security certificate to be effective. Information about configuring SSL certificates for Tomcat is at this website: http://tomcat.apache.org/tomcat-7.0-doc/ssl-howto.html.
+
+# Verify the Installation
+Log in to OpenClinica with the username root and the password 12345678. OpenClinica requires you to change the password for the user "root" to a secure password. See Update User Profile if you need more information.
+
+The user "root" is assigned to the Study "Default". Create a user account login for yourself, with the User Type set to "technical administrator" and the User Role set to Data Manager. For instructions to create the user account, see Create a New User.
+
+ 
