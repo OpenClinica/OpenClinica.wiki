@@ -30,7 +30,7 @@ The following packages should be installed for your Operating System:
 You require "root" user access. Run all commands in the installation instructions using root-level permission.
 
 
-#Install Java<a id="install-java"></a>
+#Install Java
 
 The OpenClinica software is written in the Java programming language, so you must have Java installed on your system in order to run the OpenClinica application.
 
