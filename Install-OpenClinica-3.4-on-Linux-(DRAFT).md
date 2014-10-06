@@ -58,7 +58,7 @@ Java is now installed in the correct location.
 
 # Install Tomcat
 
-The OpenClinica software uses the Apache Tomcat Java application server.
+The OpenClinica software uses the Apache Tomcat Java application server version 7.x.
 
 ```bash
 #Create folder if it doesn't exist
@@ -68,7 +68,7 @@ mkdir -p /usr/local/oc/install
 cd /usr/local/oc/install
 
 #Download tomcat into the above folder
-#find the 32-bit/64-bit version here: https://openclinica.app.box.com/oc-downloads/1/2186656927
+wget https://dev.openclinica.com/oc/software/OpenClinica-3.2/linux/apache-tomcat-7.0.52.tar.gz
 
 #Install Tomcat by running the following:
 tar -zxvf apache-tomcat-*
@@ -79,6 +79,10 @@ ln -s /usr/local/apache-tomcat-7.0.52 /usr/local/tomcat
 #Move the web apps provided with Tomcat that are not needed by OpenClinica to another location by running:
 mkdir /usr/local/tomcat/oldwebapps
 mv /usr/local/tomcat/webapps/* /usr/local/tomcat/oldwebapps
+
+#Update the File Path parameter to the correct value
+chown -R tomcat /usr/local/tomcat/*
+chown -R tomcat /usr/local/apache-*
 ```
 Tomcat is now installed.
 
