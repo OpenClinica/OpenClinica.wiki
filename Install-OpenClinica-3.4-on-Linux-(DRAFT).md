@@ -7,8 +7,7 @@ These instructions are for installing version 3.4 of OpenClinica, and also apply
 Use the following process to acquire, install, and configure OpenClinca and its software dependencies. In each step, click the link to view detailed instructions for that step:
 
 1. Ensure your operating system meets the specified requirements
-1. Download the installation files
-1. Install Java
+1. [Install Java](#install-java)
 1. Install Tomcat
 1. Install PostgreSQL database
 1. Set up the PostgreSQL database
@@ -31,7 +30,7 @@ The following packages should be installed for your Operating System:
 You require "root" user access. Run all commands in the installation instructions using root-level permission.
 
 
-# Install Java
+#Install Java<a id="install-java"></a>
 
 The OpenClinica software is written in the Java programming language, so you must have Java installed on your system in order to run the OpenClinica application.
 
