@@ -1,0 +1,19 @@
+The following process describes the process of upgrading to OpenClinica 3.4 on Linux. Be sure to back up your database before starting the upgrade process.
+
+Before you begin, the following packages should be installed with your Linux operating system: 
+* vim
+* unzip
+* tar
+(eg:~# yum install vim)
+
+You will require "root" user access to your operating system. Run all commands in this guide with a user account possessing root-level permissions.
+
+# Upgrade to OpenClinica 3.4
+
+If you're OpenClinica version is lower than **3.2** you will need to upgrade the software stack first. 
+Upgrade [Tomcat](https://github.com/OpenClinica/OpenClinica/wiki/Install-OpenClinica-3.4-on-Linux#install-tomcat) & [Java](https://github.com/OpenClinica/OpenClinica/wiki/Install-OpenClinica-3.4-on-Linux#install-java).
+
+* Follow these [instructions](https://github.com/OpenClinica/OpenClinica/wiki/Install-OpenClinica-3.4-on-Linux#deploying-openclinica-within-tomcat) to upgrade OpenClinica.
+* Follow these [instructions](https://github.com/OpenClinica/OpenClinica/wiki/Install-OpenClinica-3.4-on-Linux#deploying-openclinica-web-services-within-tomcat) to upgrade OpenClinica Web Services. 
+
+
