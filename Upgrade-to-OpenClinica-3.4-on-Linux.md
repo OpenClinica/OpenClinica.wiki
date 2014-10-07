@@ -11,7 +11,7 @@ You will require "root" user access to your operating system. Run all commands i
 # Upgrade to OpenClinica 3.4
 
 If you're OpenClinica version is lower than **3.2** you will need to upgrade the software stack first. 
-Upgrade [Tomcat](https://github.com/OpenClinica/OpenClinica/wiki/Install-OpenClinica-3.4-on-Linux#install-tomcat) & [Java](https://github.com/OpenClinica/OpenClinica/wiki/Install-OpenClinica-3.4-on-Linux#install-java).
+Upgrade [Java](https://github.com/OpenClinica/OpenClinica/wiki/Install-OpenClinica-3.4-on-Linux#install-java) & [Tomcat](https://github.com/OpenClinica/OpenClinica/wiki/Install-OpenClinica-3.4-on-Linux#install-tomcat).
 
 * Follow these [instructions](https://github.com/OpenClinica/OpenClinica/wiki/Install-OpenClinica-3.4-on-Linux#deploying-openclinica-within-tomcat) to upgrade OpenClinica.
 * Follow these [instructions](https://github.com/OpenClinica/OpenClinica/wiki/Install-OpenClinica-3.4-on-Linux#deploying-openclinica-web-services-within-tomcat) to upgrade OpenClinica Web Services. 
