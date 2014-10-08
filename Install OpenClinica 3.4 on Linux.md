@@ -172,7 +172,7 @@ cd /usr/local/oc/install
 unzip OpenClinica-ws-v.x*
 cd OpenClinica-ws-v.x*/distribution
 unzip OpenClinica-ws.war -d OpenClinica-ws
-mv /usr/local/tomcat/webapps/OpenClinica /usr/local/tomcat/oldwebapps/OpenClinica`date +%Y_%m_%d_%H:%M:%S` 2>/dev/null; true
+mv /usr/local/tomcat/webapps/OpenClinica-ws /usr/local/tomcat/oldwebapps/OpenClinica-ws`date +%Y_%m_%d_%H:%M:%S` 2>/dev/null; true
 cp -rf OpenClinica* /usr/local/tomcat/webapps
 ```
 OpenClinica web services are now deployed for use with the database.
