@@ -9,7 +9,7 @@ Use the following process to acquire, install, and configure OpenClinca and its 
 1. Ensure your operating system meets the specified requirements
 1. [Install Java](#install-java)
 1. [Install Tomcat](#install-tomcat)
-1. [Install PostgreSQL database](#install-postgreSQL-database)
+1. [Install PostgreSQL database](#install-postgresql-database)
 1. Set up the PostgreSQL database
 1. Deploy OpenClinica within Tomcat
 1. Set Tomcat to start
