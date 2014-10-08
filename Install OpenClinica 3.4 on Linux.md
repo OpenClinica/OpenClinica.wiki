@@ -8,8 +8,8 @@ Use the following process to acquire, install, and configure OpenClinca and its 
 
 1. Ensure your operating system meets the specified requirements
 1. [Install Java](#install-java)
-1. Install Tomcat
-1. Install PostgreSQL database
+1. [Install Tomcat](#install-tomcat)
+1. [Install PostgreSQL database](#install-postgreSQL-database)
 1. Set up the PostgreSQL database
 1. Deploy OpenClinica within Tomcat
 1. Set Tomcat to start
@@ -55,7 +55,7 @@ ln -s /usr/local/jdk1* /usr/local/java
 
 Java is now installed in the correct location.
 
-# Install Tomcat
+#Install Tomcat
 
 The OpenClinica software uses the Apache Tomcat Java application server version 7.x.
 
@@ -85,7 +85,7 @@ chown -R tomcat /usr/local/apache-*
 ```
 Tomcat is now installed.
 
-# Install PostgreSQL Database
+#Install PostgreSQL Database
 
 The OpenClinica software uses PostgreSQL as an underlying relational database management system. Complete these instructions to install the PostgreSQL database.
 
