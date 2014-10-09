@@ -11,9 +11,9 @@ All characters in the installation commands are case sensitive. Also note that a
 ## Overview of Installation on Windows Systems
 Use the following process to acquire, install, and configure OpenClinca and its software dependencies. In each step, click the link to view detailed instructions for that step:
 
-**A.** [Ensure your system complies with software dependencies and operating system requirements](#A1).
+**A.** [Software dependencies and operating system requirements](#A1).
 
-**B.** Install Java
+**B.** [Install Java](#A2)
 
 **C.** Install PostgreSQL
 
@@ -68,3 +68,31 @@ New installations require the following software dependencies, all of which are 
 The software dependencies OpenClinica uses are frequently updated with minor versions and revisions. Sometimes only a matter of weeks separates the release of two adjacent versions. In some cases, the particular revision number used may no longer be available. In general, you should be able to use more recent minor versions and revisions of the software dependencies. For example, if the installation instructions refer to PostgreSQL 8.4.7.2, then PostgreSQL 8.4.8 should work successfully too (but not PostgreSQL 9).
 
 Record the version or revision number of all the software you use. If you have concerns about a particular combination, post your question to the [OpenClinica Forums](https://www.openclinica.com/forums).
+
+## B. Install Java
+
+The OpenClinica software is written in the Java programming language, so you must have Java installed on your system in order to run the OpenClinica application. Follow these instructions to install Java:
+
+1. OpenClinica 3.3 is designed to run on a Java 7 SDK platform. To avoid conflicts with other versions of Java, clear out any other Java installations on the system. Select **Start > Control Panel > Add Remove Programs**, then remove any Java JREs and SDKs.
+
+2. Create the directory `c:\oc\install`
+
+3. From one of the following websites, download the Java 7 SE Development Kit 7.0 update 52 (jdk-7u51-windows-i586.exe ) into `c:\oc\install`
+
+   From the [Java website](http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html):
+
+4. **Run** `c:\oc\install\jdk-7u51-windows-i586.exe`
+
+5. The **Open File - Security Warning** message displays.
+
+6. Click **Run**
+
+   The **Welcome to Java Installation Wizard** opens.
+
+7. Click **Next**
+
+   The Custom Setup screen displays.
+
+8. Click **Change**
+
+9. Change the path to `c:\oc\ jdk1.7.0_51\`, then click **OK**.
