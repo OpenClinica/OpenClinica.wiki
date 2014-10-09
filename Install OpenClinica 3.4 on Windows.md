@@ -91,7 +91,7 @@ The OpenClinica software is written in the Java programming language, so you mus
 
 7. Click **Next**
 
-   The Custom Setup screen displays.
+   The **Custom Setup** screen displays.
 
 8. Click **Change**
 
