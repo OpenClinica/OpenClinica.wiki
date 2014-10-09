@@ -11,7 +11,7 @@ All characters in the installation commands are case sensitive. Also note that a
 ## Overview of Installation on Windows Systems
 Use the following process to acquire, install, and configure OpenClinca and its software dependencies. In each step, click the link to view detailed instructions for that step:
 
-**A.** Ensure your system complies with software dependencies and operating system requirements.
+**A.** [Ensure your system complies with software dependencies and operating system requirements](#A1).
 
 **B.** Install Java
 
@@ -37,7 +37,7 @@ Use the following process to acquire, install, and configure OpenClinca and its 
 
 After completing the OpenClinica installation, see the Overview of OpenClinica for instructions to start using the application. A good first step is to define one or more users (especially a Study Director), and then build a Study.
 
-## A. Software Dependencies and Operating System Requirements
+## A. <a name="A1"></a>Software Dependencies and Operating System Requirements
 
 ##### Windows Configuration
 Your Windows operating system must be configured to show file extensions by default. To configure this behavior:
