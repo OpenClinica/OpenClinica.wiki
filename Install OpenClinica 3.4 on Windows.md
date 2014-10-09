@@ -11,17 +11,60 @@ All characters in the installation commands are case sensitive. Also note that a
 # Overview of Installation on Windows Systems
 Use the following process to acquire, install, and configure OpenClinca and its software dependencies. In each step, click the link to view detailed instructions for that step:
 
-* Ensure your system complies with software dependencies and operating system requirements.
-* Install Java
-* Install PostgreSQL
-* Install Tomcat
-* Starting and Stopping Tomcat
-* Set Up the PostgreSQL Database
-* Configure Tomcat to Work with OpenClinica and OpenClinica Web Services
-* Configure the OpenClinica Installation
-* Verify the Installation
-* Install OpenClinica Web Services Package
-* Configure OpenClinica Web Services
-* Verify the Installation of OpenClinica Web Services
+**A.** Ensure your system complies with software dependencies and operating system requirements.
+
+**B.** Install Java
+
+**C.** Install PostgreSQL
+
+**D.** Install Tomcat
+
+**E.** Starting and Stopping Tomcat
+
+**F.** Set Up the PostgreSQL Database
+
+**G.** Configure Tomcat to Work with OpenClinica and OpenClinica Web Services
+
+**H.** Configure the OpenClinica Installation
+
+**I.** Verify the Installation
+
+**J.** Install OpenClinica Web Services Package
+
+**K.** Configure OpenClinica Web Services
+
+**L.** Verify the Installation of OpenClinica Web Services
 
 After completing the OpenClinica installation, see the Overview of OpenClinica for instructions to start using the application. A good first step is to define one or more users (especially a Study Director), and then build a Study.
+
+# A. Software Dependencies and Operating System Requirements
+
+##### Windows Configuration
+Your Windows operating system must be configured to show file extensions by default. To configure this behavior:
+
+1. Open a **Windows Explorer** window.
+
+2. Select **Tools > Folder Options**.
+
+3. Click the **View** tab.
+
+4. In **Advanced** settings, clear the **Hide extensions for known file types** checkbox.
+
+5. Click **Apply**.
+
+##### Software Dependencies
+OpenClinica runs on any Servlet/JSP container that implements the Servlet 2.4 and JavaServer Pages 2.0 specifications from the Java Community Process. OpenClinica was developed to run on and has been tested with Apache Tomcat 7.0.52.
+
+OpenClinica runs on the PostgreSQL relational database. Using a
+JDBC (Java Database Connectivity) driver, the database connects to the OpenClinica web application and provides the data to the user.
+
+New installations require the following software dependencies, all of which are open source. These installation instructions walk through the process of downloading, installing, and configuring them for use with OpenClinica.
+
+- Java 7 Standard Edition Development Kit 7.0 update 52 (**Note:** Java frequently changes its naming conventions.)
+- Tomcat 7.0.52
+- PostgreSQL 8.4.7.2
+
+##### Other Versions of Dependent Software
+The software dependencies OpenClinica uses are frequently updated with minor versions and revisions. Sometimes only a matter of weeks separates the release of two adjacent versions. In some cases, the particular revision number used may no longer be available. In general, you should be able to use more recent minor versions and revisions of the software dependencies. For example, if the installation instructions refer to PostgreSQL 8.4.7.2, then PostgreSQL 8.4.8 should work successfully too (but not PostgreSQL 9).
+
+Record the version or revision number of all the software you use. If you have concerns about a particular combination, post your question to the [OpenClinica Forums](https://www.openclinica.com/forums).
