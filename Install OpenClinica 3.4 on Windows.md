@@ -96,3 +96,7 @@ The OpenClinica software is written in the Java programming language, so you mus
 8. Click **Change**
 
 9. Change the path to `c:\oc\ jdk1.7.0_51\`, then click **OK**.
+
+   The **Custom Setup** screen should now look like this:
+
+![alt text](https://cloud.githubusercontent.com/assets/8493408/4581431/ef312324-4fdf-11e4-963a-d03192c9dc56.png)
