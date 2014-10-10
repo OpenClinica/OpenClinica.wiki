@@ -164,6 +164,46 @@ The OpenClinica software uses the PostgreSQL relational database management syst
 
 ## D. <a name="A4"></a>Install Tomcat
 
+1. From either of the following websites, download the Windows Service Installer Version, apache-tomcat-7.0.52.exe, and save it to `c:\oc\install:`
+
+   From the [Apache website](http://tomcat.apache.org/download-70.cgi)
+
+2. Run `c:\oc\install\ apache-tomcat-7.0.52.exe`
+   
+   The **Apache Tomcat Setup Installation Wizard** opens.
+
+3. When the **Open File - Security Warning message** displays, click **Run**.
+
+4. On the **Welcome** screen of the Apache Tomcat Setup Installation Wizard, click **Next**.
+
+   The **License Agreement** screen displays.
+
+5. Click **I Agree** to accept the agreement.
+
+   The **Choose Components** screen displays.
+
+6. Click **Next** to accept the default values.
+
+   The **Configuration** screen displays.
+
+7. Click **Next** to accept the default values.
+
+   The **Java Virtual Machine** screen displays.
+
+8. Click ..., then select the path you installed the JDK into:`c:\oc\ jdk1.7.0_51\`
+
+   The screen now should look like this:
+
+   ![alt text](https://cloud.githubusercontent.com/assets/8493408/4594863/7ec64e2a-5093-11e4-89b7-c2a1b12907a5.png)
+
+9. Click **Next**.
+
+   The **Choose Install Location** screen displays.
+
+10. Edit the **Destination Folder** to be `c:\oc\tomcat.` The screen should look like this:
+
+   ![alt text](https://cloud.githubusercontent.com/assets/8493408/4594924/fa27169e-5093-11e4-90f7-22503392cc50.png)
+
 ## E. <a name="A5"></a>Starting and Stopping Tomcat
 
 ## F. <a name="A6"></a>Set Up the PostgreSQL Database
