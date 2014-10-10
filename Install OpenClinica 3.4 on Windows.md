@@ -21,19 +21,21 @@ Use the following process to acquire, install, and configure OpenClinca and its 
 
 **E.** [Starting and Stopping Tomcat](#A5)
 
-**F.** [Set Up the PostgreSQL Database](#A6)
+**F.** [Install OpenClinica Package](#A6)
 
-**G.** [Configure Tomcat to Work with OpenClinica and OpenClinica Web Services](#A7)
+**G.** [Set Up the PostgreSQL Database](#A7)
 
-**H.** [Configure the OpenClinica Installation](#A8)
+**H.** [Configure Tomcat to Work with OpenClinica and OpenClinica Web Services](#A8)
 
-**I.** [Verify the Installation](#A9)
+**I.** [Configure the OpenClinica Installation](#A9)
 
-**J.** [Install OpenClinica Web Services Package](#A10)
+**J.** [Verify the Installation](#A10)
 
-**K.** [Configure OpenClinica Web Services](#A11)
+**K.** [Install OpenClinica Web Services Package](#A11)
 
-**L.** [Verify the Installation of OpenClinica Web Services](#A12)
+**L.** [Configure OpenClinica Web Services](#A12)
+
+**M.** [Verify the Installation of OpenClinica Web Services](#A13)
 
 After completing the OpenClinica installation, see the Overview of OpenClinica for instructions to start using the application. A good first step is to define one or more users (especially a Study Director), and then build a Study.
 
@@ -238,7 +240,7 @@ Start Tomcat using any one of these methods:
 
    When you need to stop Tomcat, type `net stop tomcat7`, then press **Enter**.
 
-## F. <a name="A6"></a>Set Up the PostgreSQL Database
+## F. <a name="A6"></a>Install OpenClinica Package
 
 1. Download the OpenClinica software, OpenClinica-v.x.y.zip, from the [OpenClinica website] (https://community.openclinica.com/project/openclinica). To download the software, you need a community account, which is free to create. You will be required to log in to this account to download the OpenClinica software.
 
@@ -256,7 +258,7 @@ Start Tomcat using any one of these methods:
 
 6. Copy `c:\oc\install\OpenClinica-v.x.y\distribution\OpenClinica.war` to `c:\oc\tomcat\webapps`.
 
-## G. <a name="A7"></a>Configure Tomcat to Work with OpenClinica and OpenClinica Web Services
+## G. <a name="A7"></a>Set Up the PostgreSQL Database
 
 Complete these instructions to setup PostgreSQL database.
 
@@ -273,27 +275,27 @@ Complete these instructions to setup PostgreSQL database.
   
   2. Select **Tools > Query** tool.
    
-   The Query window opens.
+    The **Query** window opens.
 
   3. In the **SQL Editor** box, delete all the text.
 
   4. In the **SQL Editor** box, type the following:
 
-   `CREATE ROLE clinica LOGIN ENCRYPTED PASSWORD 'clinica' SUPERUSER NOINHERIT NOCREATEDB NOCREATEROLE;`
+    `CREATE ROLE clinica LOGIN ENCRYPTED PASSWORD 'clinica' SUPERUSER NOINHERIT NOCREATEDB NOCREATEROLE;`
 
   4. Select **Query > Execute**, which runs the SQL query.
 
-   When the query completes, a message displays in the History window.
+    When the query completes, a message displays in the History window.
 
   5. In the **SQL Editor** box, delete all the text.
 
   6. In the **SQL Editor** box, type the following:
 
-   `CREATE DATABASE openclinica WITH ENCODING='UTF8' OWNER=clinica;`
+    `CREATE DATABASE openclinica WITH ENCODING='UTF8' OWNER=clinica;`
 
   7. Select **Query > Execute**.
 
-   When the query completes, a message displays in the **History** window.
+    When the query completes, a message displays in the **History** window.
 
   8. Close the **Query** window, and click **No** when prompted to save changes.
 
@@ -310,12 +312,15 @@ Complete these instructions to setup PostgreSQL database.
   e. In the **Login Role** for clinica box that displays, enter the new password and re-enter it, then click **OK**.
    
    Record the password for future use.
-## H. <a name="A8"></a>Configure the OpenClinica Installation
 
-## I. <a name="A9"></a>Verify the Installation
+## H. <a name="A8"></a>Configure Tomcat to Work with OpenClinica and (if installed) OpenClinica Web Services
 
-## J. <a name="A10"></a>Install OpenClinica Web Services Package
+## I. <a name="A9"></a>Configure the OpenClinica Application
 
-## K. <a name="A11"></a>Configure OpenClinica Web Services
+## J. <a name="A10"></a>Verify the Installation
 
-## L. <a name="A12"></a>Verify the Installation of OpenClinica Web Services
+## K. <a name="A11"></a>Install OpenClinica Web Services Package
+
+## L. <a name="A12"></a>Configure OpenClinica Web Services
+
+## M. <a name="A13"></a>Verify the Installation of OpenClinica Web Services
