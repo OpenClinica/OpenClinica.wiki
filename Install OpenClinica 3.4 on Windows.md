@@ -15,25 +15,25 @@ Use the following process to acquire, install, and configure OpenClinca and its 
 
 **B.** [Install Java](#A2)
 
-**C.** Install PostgreSQL
+**C.** [Install PostgreSQL](#A3)
 
-**D.** Install Tomcat
+**D.** [Install Tomcat](#A4)
 
-**E.** Starting and Stopping Tomcat
+**E.** [Starting and Stopping Tomcat](#A5)
 
-**F.** Set Up the PostgreSQL Database
+**F.** [Set Up the PostgreSQL Database](#A6)
 
-**G.** Configure Tomcat to Work with OpenClinica and OpenClinica Web Services
+**G.** [Configure Tomcat to Work with OpenClinica and OpenClinica Web Services](#A7)
 
-**H.** Configure the OpenClinica Installation
+**H.** [Configure the OpenClinica Installation](#A8)
 
-**I.** Verify the Installation
+**I.** [Verify the Installation](#A9)
 
-**J.** Install OpenClinica Web Services Package
+**J.** [Install OpenClinica Web Services Package](#A10)
 
-**K.** Configure OpenClinica Web Services
+**K.** [Configure OpenClinica Web Services](#A11)
 
-**L.** Verify the Installation of OpenClinica Web Services
+**L.** [Verify the Installation of OpenClinica Web Services](#A12)
 
 After completing the OpenClinica installation, see the Overview of OpenClinica for instructions to start using the application. A good first step is to define one or more users (especially a Study Director), and then build a Study.
 
@@ -69,7 +69,7 @@ The software dependencies OpenClinica uses are frequently updated with minor ver
 
 Record the version or revision number of all the software you use. If you have concerns about a particular combination, post your question to the [OpenClinica Forums](https://www.openclinica.com/forums).
 
-## B. Install Java
+## B. <a name="A2"></a>Install Java
 
 The OpenClinica software is written in the Java programming language, so you must have Java installed on your system in order to run the OpenClinica application. Follow these instructions to install Java:
 
@@ -107,8 +107,62 @@ The OpenClinica software is written in the Java programming language, so you mus
 
 11. Click **Cancel**, and in the confirmation dialog box click **Yes**.
 
-   The ***Install Success*** screen displays.
+   The **Install Success** screen displays.
 
 12. Click **Close**
 
 13. A web browser window opens, presenting you with the option to register the JDK. Register, or close the window.
+
+## C. <a name="A3"></a>Install PostgreSQL Database
+
+The OpenClinica software uses the PostgreSQL relational database management system.  Complete these instructions to install PostgreSQL.
+
+1. From [this location](http://www.enterprisedb.com/postgresql-8421-installers-win32?ls=Crossover&type=Crossover), download the executable to `c:\oc\install`.
+
+2. Run the executable
+
+   The **Open File Security Warning** message displays
+
+3. Click **Run**.
+
+   The **PostgreSQL Installation Wizard** opens.
+
+4. Click **Next**.
+
+   The **Installation directory** screen displays.
+
+5. Click **Next** to accept the default values.
+
+   The **Data directory** screen displays.
+
+6. Click **Next** to accept the default values.
+
+   The **Password** screen displays.
+
+7. Enter a password for the Postgres superuser. Record the password for use later in the installation process. Re-enter the password, and click **Next**.
+
+   The **Port** screen displays.
+
+8. Click **Next** to accept the default value (5432).
+
+   The **Advanced Options** screen displays.
+
+![alt text](https://cloud.githubusercontent.com/assets/8493408/4594642/51e8aca6-5091-11e4-80d8-01f351b99694.gif)
+
+## D. <a name="A4"></a>Install Tomcat
+
+## E. <a name="A5"></a>Starting and Stopping Tomcat
+
+## F. <a name="A6"></a>Set Up the PostgreSQL Database
+
+## G. <a name="A7"></a>Configure Tomcat to Work with OpenClinica and OpenClinica Web Services
+
+## H. <a name="A8"></a>Configure the OpenClinica Installation
+
+## I. <a name="A9"></a>Verify the Installation
+
+## J. <a name="A10"></a>Install OpenClinica Web Services Package
+
+## K. <a name="A11"></a>Configure OpenClinica Web Services
+
+## L. <a name="A12"></a>Verify the Installation of OpenClinica Web Services
