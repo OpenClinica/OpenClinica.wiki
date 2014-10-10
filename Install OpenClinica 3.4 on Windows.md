@@ -99,7 +99,7 @@ The OpenClinica software is written in the Java programming language, so you mus
 
    The **Custom Setup** screen should now look like this:
 
-![alt text](https://cloud.githubusercontent.com/assets/8493408/4581431/ef312324-4fdf-11e4-963a-d03192c9dc56.png)
+   ![alt text](https://cloud.githubusercontent.com/assets/8493408/4581431/ef312324-4fdf-11e4-963a-d03192c9dc56.png)
 
 10. Click **Next**
 
@@ -147,7 +147,20 @@ The OpenClinica software uses the PostgreSQL relational database management syst
 
    The **Advanced Options** screen displays.
 
-![alt text](https://cloud.githubusercontent.com/assets/8493408/4594642/51e8aca6-5091-11e4-80d8-01f351b99694.gif)
+   ![alt text](https://cloud.githubusercontent.com/assets/8493408/4594642/51e8aca6-5091-11e4-80d8-01f351b99694.gif)
+
+9. Complete the screen as follows:
+  * For Locale, select **Default** locale.
+  * Clear the **Install pl/pgsql in template1** database? checkbox.
+  * Click **Next**.
+
+   The **Ready to install** screen displays.
+
+10. Click **Next** to start the installation.
+
+   When the installation finishes, the **Completing the PostgreSQL Setup Wizard** screen displays.
+
+11. Clear the **Launch Stackbuilder at exit** checkbox, then click **Finish**.
 
 ## D. <a name="A4"></a>Install Tomcat
 
