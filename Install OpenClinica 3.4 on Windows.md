@@ -240,8 +240,76 @@ Start Tomcat using any one of these methods:
 
 ## F. <a name="A6"></a>Set Up the PostgreSQL Database
 
+1. Download the OpenClinica software, OpenClinica-v.x.y.zip, from the [OpenClinica website] (https://community.openclinica.com/project/openclinica). To download the software, you need a community account, which is free to create. You will be required to log in to this account to download the OpenClinica software.
+
+   After downloading the OpenClinica software, move it to the directory with the other software dependencies you downloaded: `c:\oc\install`.
+
+2. Right-click OpenClinica-v.x.y.zip and select **Extract All**.
+
+   The **Extraction Wizard** opens.
+
+3. Click **Next**.
+
+4. In the next screen, change the directory to `c:\oc\install`, and click **Next**.
+
+5. In the next screen, clear the **Show Extracted Files** checkbox, and click **Finish**.
+
+6. Copy `c:\oc\install\OpenClinica-v.x.y\distribution\OpenClinica.war` to `c:\oc\tomcat\webapps`.
+
 ## G. <a name="A7"></a>Configure Tomcat to Work with OpenClinica and OpenClinica Web Services
 
+Complete these instructions to setup PostgreSQL database.
+
+1. Select **Start > Programs > PostgreSQL 8.4 > pgAdminIII**.
+
+2. The **pgAdminIII** window opens. Right-click the PostgreSQL 8.4 (localhost:5432) icon, and select **Connect**, as shown here:
+
+   ![alt text](https://cloud.githubusercontent.com/assets/8493408/4597636/2158bda0-50b0-11e4-893d-ec219f5f5ce5.gif)
+
+3. Log in to the database server using the password you set up during the PostgreSQL installation.
+
+4. Create the database openclinica and the database user clinica, which OpenClinica uses to connect to the database:
+  1. Expand the databases, and select **postgreSQL**.
+  
+  2. Select **Tools > Query** tool.
+   
+   The Query window opens.
+
+  3. In the **SQL Editor** box, delete all the text.
+
+  4. In the **SQL Editor** box, type the following:
+
+   `CREATE ROLE clinica LOGIN ENCRYPTED PASSWORD 'clinica' SUPERUSER NOINHERIT NOCREATEDB NOCREATEROLE;`
+
+  4. Select **Query > Execute**, which runs the SQL query.
+
+   When the query completes, a message displays in the History window.
+
+  5. In the **SQL Editor** box, delete all the text.
+
+  6. In the **SQL Editor** box, type the following:
+
+   `CREATE DATABASE openclinica WITH ENCODING='UTF8' OWNER=clinica;`
+
+  7. Select **Query > Execute**.
+
+   When the query completes, a message displays in the **History** window.
+
+  8. Close the **Query** window, and click **No** when prompted to save changes.
+
+5. The database password is set to ***clinica*** by default, which is not a secure password. Change the password as follows:
+
+  a. In the **pgAdminIII** window, expand and select **Login Roles**.
+
+  b. Select **View > Refresh**.
+
+  c. The clinica database user is listed.
+
+  d. Right-click the clinica user account and select **Properties**.
+
+  e. In the **Login Role** for clinica box that displays, enter the new password and re-enter it, then click **OK**.
+   
+   Record the password for future use.
 ## H. <a name="A8"></a>Configure the OpenClinica Installation
 
 ## I. <a name="A9"></a>Verify the Installation
