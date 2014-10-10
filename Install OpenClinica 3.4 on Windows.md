@@ -100,3 +100,15 @@ The OpenClinica software is written in the Java programming language, so you mus
    The **Custom Setup** screen should now look like this:
 
 ![alt text](https://cloud.githubusercontent.com/assets/8493408/4581431/ef312324-4fdf-11e4-963a-d03192c9dc56.png)
+
+10. Click **Next**
+
+   The Setup Wizard installs the JDK. When setup completes, a screen to install JRE7 displays.
+
+11. Click **Cancel**, and in the confirmation dialog box click **Yes**.
+
+   The ***Install Success*** screen displays.
+
+12. Click **Close**
+
+13. A web browser window opens, presenting you with the option to register the JDK. Register, or close the window.
