@@ -315,12 +315,122 @@ Complete these instructions to setup PostgreSQL database.
 
 ## H. <a name="A8"></a>Configure Tomcat to Work with OpenClinica and (if installed) OpenClinica Web Services
 
+1. Select **Start>All Programs > Apache Tomcat 7.0 > Configure Tomcat**.
+
+   The **Apache Tomcat 7** Properties window opens.
+
+2. Please click the **Java Options** tab described in the ***Configure Tomcat*** section and add the following 
+   
+   `-XX:+UseParallelGC` 
+
+   `-XX:ParallelGCThreads=n`
+
+   `-XX:MaxPermSize=180m`
+
+   `-XX:+CMSClassUnloadingEnabled`
+
+   On Java Console set Maximum Pool Size to 1280.
+
+   Please note that the minimum RAM requirement is 1280 MB of memory for these settings, so the CPU is expected to have much higher RAM available.
+
+   `n` is the number of cores of your CPU.  There should be no spaces before or after each entry. Each entry should be on a new line. The MaxPermSize value depends on the number of .war files that you are deploying. For instance, if you deploy web and web services, XX:MaxPermSize should be set to 360m. 
+ 
+   `-XX:ParallelGCThreads` = # of cores of your CPU, as long as the number of processors on your CPU are lesser than 8.
+
+   This setting is based upon the number of war files deployed. The web war needs a 180m of PermGen and the ws war needs a 90m of PermGen memory settings.
+
+3. The window should now look like this:
+
+![alt text](https://cloud.githubusercontent.com/assets/8493408/4598423/c8f160a0-50b8-11e4-9f29-131bf2f324a1.gif)
+
+4. Click **Apply**, which completes the configuration of Tomcat.
+
+5. Start Tomcat:
+
+  a. Click the **General** tab.
+
+  b. On the **General** page, click **Start**.
+
+6. In about five minutes, Tomcat will be fully started. Verify it is fully started by opening the file 
+
+   `c:\oc\tomcat\logs\tomcat7-stderr.current date.out`, and looking for this line:
+ 
+   `INFO: Server Startup in XXXXX ms`
+
+7. After verifying Tomcat has fully started, in the **General** page of the **Apache Tomcat 7 Properties** window, click **Stop**.
+
+8. Wait two minutes for Tomcat to stop, then delete OpenClinca.war from `c:\oc\tomcat\webapps`.
+
 ## I. <a name="A9"></a>Configure the OpenClinica Application
+
+If you followed all the previous instructions exactly, there is only one property in the configuration file, datainfo.properties, that you may need to change in order for OpenClinica to start. There are other properties in the configuration file you will probably want to modify for your system, however.
+
+1. Using WordPad, open the configuration file:
+
+   `c:\oc\tomcat\webapps\OpenClinica\WEB-INF\classes\datainfo.properties`
+
+2. Edit values for the properties in the datainfo.properties file. You must change the value for dbPass to the password you selected when you set-up PostgreSQL. Change the values for any other properties. The datainfo.properties file for Windows is the same as for Linux.
+
+3. When you finish making changes, save the file.
+
+4. You may also need to configure OpenClinica for internationalization should you wish to utilize OpenClinica in different languages. Also, if you need to use some UTF-8 characters in your application, you may need to modify your default connecter configuration. For more information regarding configuring OpenClinica for internationalization and using UTF-8 characters, please refer to [this resource (https://docs.openclinica.com/3.1/technical-documents/openclinica-and-internationalization)
 
 ## J. <a name="A10"></a>Verify the Installation
 
+At this point, Java, Tomcat, PostgreSQL, and OpenClinica are installed and set up. Verify the installation was successful by following these steps:
+
+1. Restart Tomcat
+
+2. Open a web browser and access OpenClinica at the following URL:
+
+   `[http://localhost:8080/OpenClinica](http://localhost:8080/OpenClinica)`
+
+   (The port number may be different if you changed the configuration of your Tomcat instance that is running OpenClinica.)  The OpenClinica Login page should display.
+
+3. Log in to OpenClinica using the default user name ***root*** and password ***12345678***. You will be forced to change the password for the user "root" to a secure password.  
+
+4. The user ***root*** is assigned to a default Study named ***Default***. Create a user account for yourself, with the User Type set to ***technical administrator*** and the User Role set to Data Manager.
+
+5. Log out and stop Tomcat if you now plan to install Web Services Package.
+
 ## K. <a name="A11"></a>Install OpenClinica Web Services Package
 
+Web Services are optional. You do not need to install them if you are not planning on using web services.
+
+1. Download the OpenClinica-ws software, OpenClinica-ws-v.x.y.zip, from the [OpenClinica website](https://community.openclinica.com/project/openclinica). To download the software, you need a community account, which is free to create. You will be required to log in to the account to download the OpenClinica software. After downloading the OpenClinica-ws software, move it to the directory with the other software dependencies you downloaded: `c:\oc\install`.
+
+2. Right-click OpenClinica-ws-v.x.y.zip and select **Extract All**.
+
+3.   The Extraction Wizard opens.
+
+4. Click **Next**.
+
+5. In the next screen, change the directory to `c:\oc\install`, and click **Next**.
+
+6. In the next screen, clear the **Show Extracted Files** checkbox, and click **Finish**.
+
+7. Copy `c:\oc\install\OpenClinica-ws-v.x.y\distribution\OpenClinica-ws.war` to `c:\oc\tomcat\webapps`.
+
+8. Restart Tomcat then stop Tomcat following the intructions from above.
+
 ## L. <a name="A12"></a>Configure OpenClinica Web Services
+
+If you followed all the previous instructions exactly, there is only one property in the configuration file, datainfo.properties, that you may need to change in order for OpenClinica Web Services to start. There are other properties in the configuration file you will probably want to modify for your system, however.
+Note: Most of the properties are not needed or used for Web Services.
+
+1. Using WordPad, open the configuration file:
+
+   `c:\oc\tomcat\webapps\OpenClinica-ws\WEB-INF\classes\datainfo.properties`
+
+2. Edit values for the properties in the datainfo.properties file. You must change all values from Database Configuration section of datainfo.properties file to reflect your settings in datainfo.properties file for OpenClinica application. Change the values for any other properties.
+
+   The datainfo.properties file for Windows is the same as for Linux.
+
+3. If you are installing Web Services for OpenClinica 3.1.2 and earlier please edit ***adminEmail*** property (section 5 - adminEmail) if you would like e-mail to be send through ***Contact*** link from Web Services welcome page.
+
+4. Other properties that can be configured for web services are:
+  - Section 11 - Logging configuration
+
+5. When you finish making changes, save the file.
 
 ## M. <a name="A13"></a>Verify the Installation of OpenClinica Web Services
