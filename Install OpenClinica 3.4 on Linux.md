@@ -195,6 +195,9 @@ chmod a+x /etc/init.d/tomcat
 
 If you followed all the previous instructions exactly, there is only one property in the configuration file, datainfo.properties, that you may need to change in order for OpenClinica to start. There are other properties in the configuration file you will probably want to modify for your system.
 
+**Important change in 3.4:** The first time you install OpenClinica you will configure datainfo.properties here: `/usr/local/tomcat/webapps/OpenClinica/WEB-INF/classes/datainfo.properties`. 
+Consequent configuration changes SHOULD be made here `/usr/local/tomcat/webapps/openclinica.config`.
+
 1. Open the configuration file: /usr/local/tomcat/webapps/OpenClinica/WEB-INF/classes/datainfo.properties
 1. Edit values for the properties in the datainfo.properties file. You must change the value for dbPass to the password you selected in Set Up the PostgreSQL Database. Change the values for any other properties, then save the file.
 1. Update the filePath parameter to the right value.
