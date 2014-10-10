@@ -166,7 +166,7 @@ The OpenClinica software uses the PostgreSQL relational database management syst
 
 1. From either of the following websites, download the Windows Service Installer Version, apache-tomcat-7.0.52.exe, and save it to `c:\oc\install:`
 
-   From the [Apache website](http://tomcat.apache.org/download-70.cgi)
+   [Apache website](http://tomcat.apache.org/download-70.cgi)
 
 2. Run `c:\oc\install\ apache-tomcat-7.0.52.exe`
    
@@ -204,7 +204,27 @@ The OpenClinica software uses the PostgreSQL relational database management syst
 
    ![alt text](https://cloud.githubusercontent.com/assets/8493408/4594924/fa27169e-5093-11e4-90f7-22503392cc50.png)
 
+11. Click **Install** to start the installation.
+
+   When the installation is finished, the **Completing the Apache Tomcat Setup Wizard** screen displays.
+
+12. Complete the screen as follows:
+  * Clear the **Run Apache Tomcat** checkbox.
+  * Clear the **Show Readme** checkbox.
+
+   The screen should now look like this:
+
+   ![alt text](https://cloud.githubusercontent.com/assets/8493408/4594979/8beb2386-5094-11e4-9442-0f42c5a8df2d.png)
+
+13. Click **Finish**.
+
+   Create the directory `c:\oc\tomcat\oldwebapps`.
+
+14. Move the web apps provided with Tomcat that OpenClinica does not need by moving the contents of `c:\oc\tomcat\webapps` to `c:\oc\tomcat\oldwebapps`.
+
 ## E. <a name="A5"></a>Starting and Stopping Tomcat
+
+
 
 ## F. <a name="A6"></a>Set Up the PostgreSQL Database
 
