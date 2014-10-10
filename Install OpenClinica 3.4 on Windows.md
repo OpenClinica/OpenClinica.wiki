@@ -341,7 +341,7 @@ Complete these instructions to setup PostgreSQL database.
 
 3. The window should now look like this:
 
-![alt text](https://cloud.githubusercontent.com/assets/8493408/4598423/c8f160a0-50b8-11e4-9f29-131bf2f324a1.gif)
+   ![alt text](https://cloud.githubusercontent.com/assets/8493408/4598423/c8f160a0-50b8-11e4-9f29-131bf2f324a1.gif)
 
 4. Click **Apply**, which completes the configuration of Tomcat.
 
@@ -373,7 +373,7 @@ If you followed all the previous instructions exactly, there is only one propert
 
 3. When you finish making changes, save the file.
 
-4. You may also need to configure OpenClinica for internationalization should you wish to utilize OpenClinica in different languages. Also, if you need to use some UTF-8 characters in your application, you may need to modify your default connecter configuration. For more information regarding configuring OpenClinica for internationalization and using UTF-8 characters, please refer to [this resource (https://docs.openclinica.com/3.1/technical-documents/openclinica-and-internationalization)
+4. You may also need to configure OpenClinica for internationalization should you wish to utilize OpenClinica in different languages. Also, if you need to use some UTF-8 characters in your application, you may need to modify your default connecter configuration. For more information regarding configuring OpenClinica for internationalization and using UTF-8 characters, please refer to [this resource] (https://docs.openclinica.com/3.1/technical-documents/openclinica-and-internationalization)
 
 ## J. <a name="A10"></a>Verify the Installation
 
@@ -434,3 +434,15 @@ Note: Most of the properties are not needed or used for Web Services.
 5. When you finish making changes, save the file.
 
 ## M. <a name="A13"></a>Verify the Installation of OpenClinica Web Services
+
+1. Restart Tomcat
+
+2. Point your web browser to the OpenClinica Web Services welcome page: 
+
+   `http://<<server url>>:8080/OpenClinica-ws` 
+
+   The OpenClinica Web Services Welcome page should display.
+
+3. Verify the version number is v.x.x-Community, where v.x.x is the version number you upgraded OpenClinica Web Services to. The version number is displayed in the lower right corner of the page.
+
+   Web Services should have the same version as OpenClinica application.
