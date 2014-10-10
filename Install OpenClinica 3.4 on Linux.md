@@ -12,8 +12,9 @@ Use the following process to acquire, install, and configure OpenClinca and its 
 1. [Install PostgreSQL database](#install-postgresql-database)
 1. Set up the PostgreSQL database
 1. Deploy OpenClinica within Tomcat
-1. Set Tomcat to start
 1. Configure the OpenClinica application
+1. Configure the OpenClinica Web Services application
+1. Set Tomcat to start
 1. Restart the system and verify access to OpenClinica
 1. Configure Tomcat to use HTTPS
 1. Verify the installation by ensuring you can log in to OpenClinica.
@@ -177,20 +178,6 @@ cp -rf OpenClinica* /usr/local/tomcat/webapps
 ```
 OpenClinica web services are now deployed for use with the database.
 
-# Set Tomcat to Start
-
-
-```bash
-#To set Tomcat to start automatically on system startup, run the following:
-cp /usr/local/oc/install/OpenClinica-v.x*/install-docs/linux/tomcat /etc/init.d/
-cd /etc/init.d
-chmod a+x /etc/init.d/tomcat
-/sbin/chkconfig --add tomcat #(Note: This command is only for Red Hat Linux. For other operating systems, see the operating system instructions for adding an init script.)
-
-#To stop and start Tomcat manually by issuing commands, run the following:
-/usr/local/tomcat/bin/shutdown.sh (stops Tomcat)
-/usr/local/tomcat/bin/startup.sh (starts Tomcat)
-```
 # Configure the OpenClinica Application
 
 If you followed all the previous instructions exactly, there is only one property in the configuration file, datainfo.properties, that you may need to change in order for OpenClinica to start. There are other properties in the configuration file you will probably want to modify for your system.
@@ -213,6 +200,10 @@ You may also need to configure OpenClinica for internationalization should you w
 
 If you followed all the previous instructions exactly, there is only one property in the configuration file, datainfo.properties, that you may need to change in order for OpenClinica Web Services to start. There are other properties in the configuration file you will probably want to modify for your system.
 
+**Important change in 3.4:** The first time you install OpenClinica you will configure datainfo.properties here: `/usr/local/tomcat/webapps/OpenClinica-ws/WEB-INF/classes/datainfo.properties`. 
+Consequent configuration changes SHOULD be made here `/usr/local/tomcat/webapps/openclinica-ws.config`.
+
+
 Note: Most of the properties are not needed or used for Web Services, see Description of datainfo.properties File for Web Services for more information on what settings are actually used.
 
 1. Open the configuration file: /usr/local/tomcat/webapps/OpenClinica-ws/WEB-INF/classes/datainfo.properties
@@ -222,6 +213,19 @@ Note: Most of the properties are not needed or used for Web Services, see Descri
 ```bash
 chown -R tomcat /usr/local/tomcat/*
 chown -R tomcat /usr/local/apache-*
+```
+# Set Tomcat to Start
+
+```bash
+#To set Tomcat to start automatically on system startup, run the following:
+cp /usr/local/oc/install/OpenClinica-v.x*/install-docs/linux/tomcat /etc/init.d/
+cd /etc/init.d
+chmod a+x /etc/init.d/tomcat
+/sbin/chkconfig --add tomcat #(Note: This command is only for Red Hat Linux. For other operating systems, see the operating system instructions for adding an init script.)
+
+#To stop and start Tomcat manually by issuing commands, run the following:
+/usr/local/tomcat/bin/shutdown.sh (stops Tomcat)
+/usr/local/tomcat/bin/startup.sh (starts Tomcat)
 ```
 
 # Verify Access to OpenClinica
