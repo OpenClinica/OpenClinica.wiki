@@ -170,7 +170,7 @@ The OpenClinica software uses the PostgreSQL relational database management syst
 
    [Apache website](http://tomcat.apache.org/download-70.cgi)
 
-2. Run `c:\oc\install\ apache-tomcat-7.0.52.exe`
+2. Run `c:\oc\install\apache-tomcat-7.0.52.exe`
    
    The **Apache Tomcat Setup Installation Wizard** opens.
 
