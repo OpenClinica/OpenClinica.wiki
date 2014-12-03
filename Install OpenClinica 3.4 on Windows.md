@@ -365,6 +365,10 @@ Complete these instructions to setup PostgreSQL database.
 
 If you followed all the previous instructions exactly, there is only one property in the configuration file, datainfo.properties, that you may need to change in order for OpenClinica to start. There are other properties in the configuration file you will probably want to modify for your system, however.
 
+**Important change in 3.4:** The first time you install OpenClinica you will configure datainfo.properties here: `c:\oc\tomcat\webapps\OpenClinica\WEB-INF\classes\datainfo.properties`. 
+Consequent configuration changes SHOULD be made here `c:\oc\tomcat\webapps\openclinica.config`.
+
+
 1. Using WordPad, open the configuration file:
 
    `c:\oc\tomcat\webapps\OpenClinica\WEB-INF\classes\datainfo.properties`
@@ -417,6 +421,9 @@ Web Services are optional. You do not need to install them if you are not planni
 
 If you followed all the previous instructions exactly, there is only one property in the configuration file, datainfo.properties, that you may need to change in order for OpenClinica Web Services to start. There are other properties in the configuration file you will probably want to modify for your system, however.
 Note: Most of the properties are not needed or used for Web Services.
+
+**Important change in 3.4:** The first time you install OpenClinica you will configure datainfo.properties here: `c:\oc\tomcat\webapps\OpenClinica-ws\WEB-INF\classes\datainfo.properties`. 
+Consequent configuration changes SHOULD be made here `c:\oc\tomcat\webapps\openclinica.config`.
 
 1. Using WordPad, open the configuration file:
 
