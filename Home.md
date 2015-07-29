@@ -4,6 +4,5 @@ OpenClinica is an open source software for Electronic Data Capture (EDC) and Cli
 
 # Contents
 
-- [[Install OpenClinica 3.4 on Windows|Install-OpenClinica-3.4-on-Windows]]
-- [[Install OpenClinica 3.4 on Linux|Install-OpenClinica-3.4-on-Linux]]
-- [[Upgrade to OpenClinica 3.4 on Linux|Upgrade-to-OpenClinica-3.4-on-Linux]]
+- [[Install OpenClinica 3.6 on Windows|Install-OpenClinica-3.6-on-Windows]]
+- [[Install OpenClinica 3.6 on Linux|Install-OpenClinica-3.6-on-Linux]]
