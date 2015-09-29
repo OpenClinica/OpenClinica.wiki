@@ -1,6 +1,6 @@
 The recommended and tested platform is RHEL/CentOS 6.5
 
-These instructions are for installing version 3.6 of OpenClinica, and also apply to installing the maintenance releases of 3.6 for example 3.6.1. When you see v.x or v.x.y in the instructions, use your version number, e.g. 3.6.1.
+These instructions are for installing version 3.6/7 of OpenClinica, and also apply to installing the maintenance releases of 3.6/7 for example 3.6/7.1. When you see v.x or v.x.y in the instructions, use your version number, e.g. 3.6/7.1.
 
 # Overview of Installation on Linux Systems
 
@@ -151,7 +151,7 @@ cd /usr/local/oc/install
 
 #Download the OpenClinica software from the OpenClinica website: https://community.openclinica.com/project/openclinica. To download the software, you need an OpenClinica community user account, which is free to create; you will be required to log in to the account to download the OpenClinica software.
 
-#Run the following commands. In the commands, v.x is your version of OpenClinica, e.g. 3.6:
+#Run the following commands. In the commands, v.x is your version of OpenClinica, e.g. 3.6/7:
 unzip OpenClinica-v.x*
 cd OpenClinica-v.x*/distribution
 unzip OpenClinica.war -d OpenClinica
@@ -169,7 +169,7 @@ cd /usr/local/oc/install
 
 #Download the OpenClinica Web Services software from the OpenClinica website: https://community.openclinica.com/project/openclinica. To download the software, you need an OpenClinica community user account, which is free to create; you will be required to log in to the account to download the OpenClinica software.
 
-#Run the following commands. In the commands, v.x is your version of OpenClinica, e.g. 3.6:
+#Run the following commands. In the commands, v.x is your version of OpenClinica, e.g. 3.6/7:
 unzip OpenClinica-ws-v.x*
 cd OpenClinica-ws-v.x*/distribution
 unzip OpenClinica-ws.war -d OpenClinica-ws
