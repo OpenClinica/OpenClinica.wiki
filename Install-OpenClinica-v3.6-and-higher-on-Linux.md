@@ -1,6 +1,6 @@
-The recommended and tested platform is RHEL/CentOS 6.5
+The recommended and tested platform is RHEL/CentOS 6.7
 
-These instructions are for installing version 3.6-8 of OpenClinica, and also apply to installing the maintenance releases.
+These instructions are for installing version 3.6-3.10 of OpenClinica, and also apply to installing the maintenance releases.
 
 # Overview of Installation on Linux Systems
 
