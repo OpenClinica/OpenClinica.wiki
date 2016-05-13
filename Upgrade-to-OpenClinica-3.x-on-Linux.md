@@ -16,4 +16,5 @@ Upgrade [Java](https://github.com/OpenClinica/OpenClinica/wiki/Install-OpenClini
 * Follow these [instructions](https://github.com/OpenClinica/OpenClinica/wiki/Install-OpenClinica-3.5-on-Linux#deploying-openclinica-within-tomcat) to upgrade OpenClinica and [confiure](https://github.com/OpenClinica/OpenClinica/wiki/Install-OpenClinica-3.5-on-Linux#configure-the-openclinica-application) it.
 * Follow these [instructions](https://github.com/OpenClinica/OpenClinica/wiki/Install-OpenClinica-3.5-on-Linux#deploying-openclinica-web-services-within-tomcat) to upgrade OpenClinica Web Services and [configure](https://github.com/OpenClinica/OpenClinica/wiki/Install-OpenClinica-3.5-on-Linux#configure-the-openclinica-web-services) it. 
 
+**3.11 adds a new data extract format (SAS). You need to update**
 
