@@ -63,7 +63,7 @@ JDBC (Java Database Connectivity) driver, the database connects to the OpenClini
 
 New installations require the following software dependencies, all of which are open source. These installation instructions walk through the process of downloading, installing, and configuring them for use with OpenClinica.
 
-- Java 7 Standard Edition Development Kit 7.0 update 52 (**Note:** Java frequently changes its naming conventions.)
+- Java 7 Standard Edition Development Kit 7.0 update 51 (**Note:** Java frequently changes its naming conventions.)
 - Tomcat 7.0.52
 - PostgreSQL 8.4.7.2
 
@@ -80,9 +80,9 @@ The OpenClinica software is written in the Java programming language, so you mus
 
 2. Create the directory `c:\oc\install`
 
-3. From one of the following websites, download the Java 7 SE Development Kit 7.0 update 52 (jdk-7u51-windows-i586.exe ) into `c:\oc\install`
+3. From one of the following websites, download the Java 7 SE Development Kit 7.0 update 51 (jdk-7u51-windows-i586.exe ) into `c:\oc\install`
 
-   From the [Java website](http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html):
+   From the [OC Dev website](https://dev.openclinica.com/oc/software/OpenClinica-3.2/windows/):
 
 4. **Run** `c:\oc\install\jdk-7u51-windows-i586.exe`
 
