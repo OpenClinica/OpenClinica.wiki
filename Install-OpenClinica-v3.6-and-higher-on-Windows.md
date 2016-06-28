@@ -80,11 +80,11 @@ The OpenClinica software is written in the Java programming language, so you mus
 
 2. Create the directory `c:\oc\install`
 
-3. From one of the following websites, download the Java 7 SE Development Kit 7.0 update 51 (jdk-7u51-windows-i586.exe ) into `c:\oc\install`
+3. From one of the following websites, download the Java 7 SE Development Kit 7.0 update 51 (jdk-7u51-windows-x64.exe) into `c:\oc\install`
 
    From the [OC Dev website](https://dev.openclinica.com/oc/software/OpenClinica-3.2/windows/):
 
-4. **Run** `c:\oc\install\jdk-7u51-windows-i586.exe`
+4. **Run** `c:\oc\install\jdk-7u51-windows-x64.exe`
 
 5. The **Open File - Security Warning** message displays.
 
