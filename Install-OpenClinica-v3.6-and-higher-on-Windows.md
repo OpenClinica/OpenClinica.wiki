@@ -5,12 +5,12 @@ These installation instructions have been verified on the following Windows oper
 
 Please note that all these instructions require Administrator-level permissions.
 
-These instructions are for installing versions 3.6-3.10 of OpenClinica. Screenshots shown in these instructions might look different than the screens on your system because your operating system might not be exactly the same. For the same reason, your screenshots might not correspond exactly with those in the written instructions. Where the screenshot differs from the written instruction, always follow the written instruction.
+These instructions are for installing versions 3.6-3.11 of OpenClinica. Screenshots shown in these instructions might look different than the screens on your system because your operating system might not be exactly the same. For the same reason, your screenshots might not correspond exactly with those in the written instructions. Where the screenshot differs from the written instruction, always follow the written instruction.
 
 All characters in the installation commands are case sensitive. Also note that any additional white space between or after characters in commands could cause installation errors.
 
 ## Overview of Installation on Windows Systems
-Use the following process to acquire, install, and configure OpenClinca and its software dependencies. In each step, click the link to view detailed instructions for that step:
+Use the following process to acquire, install, and configure OpenClinica and its software dependencies. In each step, click the link to view detailed instructions for that step:
 
 **A.** [Software dependencies and operating system requirements](#A1).
 
@@ -360,7 +360,7 @@ Complete these instructions to setup PostgreSQL database.
 
 7. After verifying Tomcat has fully started, in the **General** page of the **Apache Tomcat 7 Properties** window, click **Stop**.
 
-8. Wait two minutes for Tomcat to stop, then delete OpenClinca.war from `c:\oc\tomcat\webapps`.
+8. Wait two minutes for Tomcat to stop, then delete OpenClinica.war from `c:\oc\tomcat\webapps`.
 
 ## I. <a name="A9"></a>Configure the OpenClinica Application
 
@@ -416,7 +416,7 @@ Web Services are optional. You do not need to install them if you are not planni
 
 7. Copy `c:\oc\install\OpenClinica-ws-v.x.y\distribution\OpenClinica-ws.war` to `c:\oc\tomcat\webapps`.
 
-8. Restart Tomcat then stop Tomcat following the intructions from above.
+8. Restart Tomcat then stop Tomcat following the instructions from above.
 
 ## L. <a name="A12"></a>Configure OpenClinica Web Services
 
