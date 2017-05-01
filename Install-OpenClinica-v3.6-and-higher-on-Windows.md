@@ -120,6 +120,8 @@ The OpenClinica software is written in the Java programming language, so you mus
 
 The OpenClinica software uses the PostgreSQL relational database management system.  Complete these instructions to install PostgreSQL.
 
+The instructions below are for PostgreSQL version 8.4. If you are installing OpenClinica 3.10 or later, we recommend using PostgreSQL version 9.5.
+
 1. From [this location](http://www.enterprisedb.com/postgresql-8421-installers-win32?ls=Crossover&type=Crossover), download the executable to `c:\oc\install`.
 
 2. Run the executable
