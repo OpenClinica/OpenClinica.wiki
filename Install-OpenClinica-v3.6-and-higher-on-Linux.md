@@ -90,6 +90,8 @@ Tomcat is now installed.
 
 The OpenClinica software uses PostgreSQL as an underlying relational database management system. Complete these instructions to install the PostgreSQL database.
 
+The instructions below are for PostgreSQL version 8.4. If you are installing OpenClinica 3.10 or later, we recommend using PostgreSQL version 9.5.
+
 ```bash
 #Create folder if it doesn't exist
 mkdir -p /usr/local/oc/install
