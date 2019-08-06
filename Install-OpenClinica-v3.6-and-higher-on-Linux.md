@@ -28,10 +28,11 @@ The following packages should be installed for your Operating System:
 * vim
 * unzip
 * tar
+
 You require "root" user access. Run all commands in the installation instructions using root-level permission.
 
 
-#Install Java
+# Install Java
 
 The OpenClinica software is written in the Java programming language, so you must have Java installed on your system in order to run the OpenClinica application.
 
@@ -56,7 +57,7 @@ ln -s /usr/local/jdk1* /usr/local/java
 
 Java is now installed in the correct location.
 
-#Install Tomcat
+# Install Tomcat
 
 The OpenClinica software uses the Apache Tomcat Java application server version 7.x.
 
@@ -86,7 +87,7 @@ chown -R tomcat /usr/local/apache-*
 ```
 Tomcat is now installed.
 
-#Install PostgreSQL Database
+# Install PostgreSQL Database
 
 The OpenClinica software uses PostgreSQL as an underlying relational database management system. Complete these instructions to install the PostgreSQL database.
 
