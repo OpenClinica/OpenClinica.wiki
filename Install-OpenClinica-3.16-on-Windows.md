@@ -93,7 +93,7 @@ The OpenClinica software is written in the Java programming language, so you mus
 
 8. Click **Set JAVA_HOME variables**
    
-   **Select Will be installed on local hard drive
+   **Select** Will be installed on local hard drive
 
    The **Custom Setup** screen should now look like this:
    
