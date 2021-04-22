@@ -65,3 +65,8 @@ New installations require the following software dependencies, all of which are 
 - Tomcat 9.0.45
 - PostgreSQL 11.11
 
+##### Download install.zip file
+
+From one of the following website, download the install.zip file for softwares and OpenClinica 3.16 war files
+
+[OC Dev website](https://dev.openclinica.com/oc/software/xxx):
