@@ -107,4 +107,7 @@ The OpenClinica software is written in the Java programming language, so you mus
 
 11. Click **Yes**
 
+12. Click **Finish**
+   
+    OpenJDK successfully installed on your system
    
