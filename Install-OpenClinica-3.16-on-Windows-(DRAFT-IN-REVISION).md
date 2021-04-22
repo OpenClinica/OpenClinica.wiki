@@ -76,9 +76,11 @@ The OpenClinica software is written in the Java programming language, so you mus
 
 1. OpenClinica 3.16 is designed to run on a OpenJDK 8 (LTS) platform. To avoid conflicts with other versions of Java, clear out any other Java installations on the system. Select **Start > Control Panel > Add Remove Programs**, then remove any Java JREs and SDKs.
 
-2. Extract the install file
+2. Install the AdobtOpenJDK 8 latest minor version
+   
+   [from here](https://adoptopenjdk.net/?variant=openjdk8&jvmVariant=hotspot)
 
-3. From install file  **Run** OpenJDK8U-jdk_x64_windows_hotspot_8u292b10.msi
+3. From downloads folder  **Run** OpenJDK8U-jdk_x64_windows_hotspot_xxx.msi
 
 4. The **Open File - Security Warning** message displays.
 
