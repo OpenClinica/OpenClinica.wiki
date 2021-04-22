@@ -79,5 +79,5 @@ The OpenClinica software is written in the Java programming language, so you mus
 
 2. Extract the install file
 
-3. 
+3. From install file  **Run** OpenJDK8U-jdk_x64_windows_hotspot_8u292b10.msi
 
