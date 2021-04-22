@@ -64,11 +64,6 @@ New installations require the following software dependencies, all of which are 
 - Tomcat 9
 - PostgreSQL 11
 
-##### Download install.zip file
-
-From one of the following website, download the install.zip file for softwares and OpenClinica 3.16 zip files
-
-[OC Dev website](https://dev.openclinica.com/oc/software/xxx/):
 
 ## B. <a name="A2"></a>Install AdoptOpenJDK
 
@@ -232,3 +227,11 @@ Start Tomcat using any one of these methods:
 
    When you need to stop Tomcat, type `net stop tomcat9`, then press **Enter**.
 
+
+## F. <a name="A6"></a>Install OpenClinica Package
+
+##### Download install.zip file
+
+From one of the following website, download the install.zip file for softwares and OpenClinica 3.16 zip files
+
+[OC Dev website](https://dev.openclinica.com/oc/software/xxx/):
