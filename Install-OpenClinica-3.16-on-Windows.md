@@ -97,4 +97,8 @@ The OpenClinica software is written in the Java programming language, so you mus
 
    The **Custom Setup** screen should now look like this:
    
+   <img width="502" alt="OpenJDK" src="https://user-images.githubusercontent.com/70550630/115750564-4be19a00-a366-11eb-8162-43f1564a7ff5.png">
+
+
+
    
