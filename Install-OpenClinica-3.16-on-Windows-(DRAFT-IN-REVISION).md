@@ -80,7 +80,7 @@ The OpenClinica software is written in the Java programming language, so you mus
    
    [from here](https://adoptopenjdk.net/?variant=openjdk8&jvmVariant=hotspot)
 
-3. From downloads folder  **Run** OpenJDK8U-jdk_x64_windows_hotspot_xxx.msi
+3. From **downloads folder**  **Run** OpenJDK8U-jdk_x64_windows_hotspot_xxx.msi
 
 4. The **Open File - Security Warning** message displays.
 
@@ -117,8 +117,10 @@ The OpenClinica software is written in the Java programming language, so you mus
 The OpenClinica software uses the PostgreSQL relational database management system.  Complete these instructions to install PostgreSQL.
 
 1. Download the PostgresSQL 11 latest version
+   
+   [from here](https://www.enterprisedb.com/postgresql-tutorial-resources-training?cid=55)
 
-2. From **install** file **Run** postgresql-11.11-2-windows-x64.exe.
+2. From **downloads folder**  **Run** postgresql-11.xx-windows-x64.exe.
 
 3. The **Open File Security Warning** message displays.
    
@@ -156,5 +158,11 @@ The OpenClinica software uses the PostgreSQL relational database management syst
 
 ## D. <a name="A4"></a>Install Tomcat
 
-1. From **install** file **Run** apache-tomcat-9.0.45.exe.
+1. Download Tomcat 9 latest version
+   
+   [from here](https://tomcat.apache.org/download-90.cgi)
+
+   **Note** Install 32-bit/64-bit Windows Service Installer from above link
+   
+2. From **downloads folder**  **Run** apache-tomcat-9.xx.exe.
 
