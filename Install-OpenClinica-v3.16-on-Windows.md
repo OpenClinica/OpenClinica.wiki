@@ -1,0 +1,65 @@
+These installation instructions have been verified on the following Windows operating systems versions:
+
+* Windows Server 2008
+* Windows Server 2012
+* Windows Server 2019
+Please note that all these instructions require Administrator-level permissions.
+
+These instructions are for installing versions 3.16 of OpenClinica. Screenshots shown in these instructions might look different than the screens on your system because your operating system might not be exactly the same. For the same reason, your screenshots might not correspond exactly with those in the written instructions. Where the screenshot differs from the written instruction, always follow the written instruction.
+
+All characters in the installation commands are case sensitive. Also note that any additional white space between or after characters in commands could cause installation errors.
+
+## Overview of Installation on Windows Systems
+Use the following process to acquire, install, and configure OpenClinica and its software dependencies. In each step, click the link to view detailed instructions for that step:
+
+**A.** [Software dependencies and operating system requirements](#A1).
+
+**B.** [Install Java](#A2)
+
+**C.** [Install PostgreSQL](#A3)
+
+**D.** [Install Tomcat](#A4)
+
+**E.** [Starting and Stopping Tomcat](#A5)
+
+**F.** [Install OpenClinica Package](#A6)
+
+**G.** [Set Up the PostgreSQL Database](#A7)
+
+**H.** [Configure Tomcat to Work with OpenClinica and OpenClinica Web Services](#A8)
+
+**I.** [Configure the OpenClinica Installation](#A9)
+
+**J.** [Verify the Installation](#A10)
+
+**K.** [Install OpenClinica Web Services Package](#A11)
+
+**L.** [Configure OpenClinica Web Services](#A12)
+
+**M.** [Verify the Installation of OpenClinica Web Services](#A13)
+
+After completing the OpenClinica installation, see the Overview of OpenClinica for instructions to start using the application. A good first step is to define one or more users (especially a Study Director), and then build a Study.
+
+## A. <a name="A1"></a>Software Dependencies and Operating System Requirements
+
+##### Windows Configuration
+Your Windows operating system must be configured to show file extensions by default. To configure this behavior:
+
+1. Open a **Windows Explorer** window.
+
+2. Select **Tools > Folder Options**.
+
+3. Click the **View** tab.
+
+4. In **Advanced** settings, clear the **Hide extensions for known file types** checkbox.
+
+5. Click **Apply**.
+
+##### Software Dependencies
+
+New installations require the following software dependencies, all of which are open source. These installation instructions walk through the process of downloading, installing, and configuring them for use with OpenClinica.
+
+- OpenJDK 8 (LTS)  (**Note:** Java frequently changes its naming conventions.)
+- Tomcat 9.0.45
+- PostgreSQL 11.11
+
