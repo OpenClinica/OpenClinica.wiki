@@ -3,6 +3,8 @@ These installation instructions have been verified on the following Windows oper
 * Windows Server 2008
 * Windows Server 2012
 * Windows Server 2019
+
+
 Please note that all these instructions require Administrator-level permissions.
 
 These instructions are for installing versions 3.16 of OpenClinica. Screenshots shown in these instructions might look different than the screens on your system because your operating system might not be exactly the same. For the same reason, your screenshots might not correspond exactly with those in the written instructions. Where the screenshot differs from the written instruction, always follow the written instruction.
