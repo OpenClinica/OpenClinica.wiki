@@ -103,7 +103,7 @@ The OpenClinica software is written in the Java programming language, so you mus
 
 10. Click **Install**
     
-    User Account Control Security Message Displays
+    **User Account Control Security Message** Displays
 
 11. Click **Yes**
 
