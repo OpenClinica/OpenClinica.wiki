@@ -76,7 +76,7 @@ The OpenClinica software is written in the Java programming language, so you mus
 
 1. OpenClinica 3.16 is designed to run on a OpenJDK 8 (LTS) platform. To avoid conflicts with other versions of Java, clear out any other Java installations on the system. Select **Start > Control Panel > Add Remove Programs**, then remove any Java JREs and SDKs.
 
-2. Install the AdobtOpenJDK 8 latest minor version
+2. Download the AdobtOpenJDK 8 latest version
    
    [from here](https://adoptopenjdk.net/?variant=openjdk8&jvmVariant=hotspot)
 
@@ -116,39 +116,41 @@ The OpenClinica software is written in the Java programming language, so you mus
 
 The OpenClinica software uses the PostgreSQL relational database management system.  Complete these instructions to install PostgreSQL.
 
-1. From **install** file **Run** postgresql-11.11-2-windows-x64.exe.
+1. Download the PostgresSQL 11 latest version
 
-2. The **Open File Security Warning** message displays.
+2. From **install** file **Run** postgresql-11.11-2-windows-x64.exe.
+
+3. The **Open File Security Warning** message displays.
    
    Click **Yes**
 
-3. Click **Next**.
+4. Click **Next**.
 
-4. The **Installation directory** screen displays.
+5. The **Installation directory** screen displays.
    
    Click **Next**
 
-5. Click **Next** to accept the default values on Select Components.
+6. Click **Next** to accept the default values on Select Components.
    
    The **Data directory** screen displays.
 
-6. Click **Next** to accept the default values.
+7. Click **Next** to accept the default values.
 
-7. Enter a password for the Postgres superuser. Record the password for use later in the installation process. Re-enter the password, and click **Next**.
+8. Enter a password for the Postgres superuser. Record the password for use later in the installation process. Re-enter the password, and click **Next**.
    
    The **Port** screen displays.
 
-8. Click **Next** to accept the default value (5432).
+9. Click **Next** to accept the default value (5432).
    
    The **Advanced Options** screen displays.
 
    <img width="549" alt="PgAdmin" src="https://user-images.githubusercontent.com/70550630/115761851-cb746680-a370-11eb-9e9e-1f1b1f7174c0.png">
 
-9. Click **Next** to accept the default values on Pre Installation Summary
+10. Click **Next** to accept the default values on Pre Installation Summary
 
-10. Click **Next** to accept Ready to Install
+11. Click **Next** to accept Ready to Install
 
-11. Click **Finish**
+12. Click **Finish**
 
 12. Click **Cancel** from Stack Builder 4.2.1 display
 
