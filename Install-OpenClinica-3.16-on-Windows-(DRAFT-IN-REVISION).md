@@ -194,7 +194,9 @@ The OpenClinica software uses the PostgreSQL relational database management syst
 
    The **Choose Install Location** screen displays.
 
-10. Edit the **Destination Folder** to be `C:\Program Files\Apache Software Foundation\Tomcat 9.0` The screen should look like this:
+10. Edit the **Destination Folder** to be `C:\Program Files\Apache Software Foundation\Tomcat 9.0`
+   
+    The screen should look like this:
 
     <img width="498" alt="tomcat location" src="https://user-images.githubusercontent.com/70550630/115781782-dd620380-a388-11eb-9ba7-7ea5c23e04b1.png">
 
@@ -203,6 +205,7 @@ The OpenClinica software uses the PostgreSQL relational database management syst
    When the installation is finished, the **Completing the Apache Tomcat Setup Wizard** screen displays.
 
 12. Complete the screen as follows:
+  
   * Clear the **Run Apache Tomcat** checkbox.
   * Clear the **Show Readme** checkbox.
 
