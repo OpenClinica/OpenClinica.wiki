@@ -216,3 +216,19 @@ The OpenClinica software uses the PostgreSQL relational database management syst
 
 13. Click **Finish**.
 
+## E. <a name="A5"></a>Starting and Stopping Tomcat
+
+Start Tomcat using any one of these methods:
+
+1. From the Apache Tomcat 9 **Properties** window:
+  * Select **Start > Apache Tomcat 9.0 > Configure Tomcat** to open the window.
+  * Click the **General** tab.
+  * On the **General** page, click the **Start** button to start Tomcat.
+
+2. Using the Windows run command:
+  * Select **Start > Run**.
+  * In the **Run** box, type `cmd`, then click **OK**.
+  * At the new command prompt, start Tomcat by typing `net start tomcat9` then press **Enter**.
+
+   When you need to stop Tomcat, type `net stop tomcat9`, then press **Enter**.
+
