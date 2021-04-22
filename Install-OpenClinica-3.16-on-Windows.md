@@ -87,3 +87,12 @@ The OpenClinica software is written in the Java programming language, so you mus
 
 6. The **Welcome to AdoptOpenJDK Setup Wizard** opens.
 
+7. Click **Next**
+
+   The **Custom Setup** screen displays.
+
+8. Click **Set JAVA_HOME variables**
+   
+   The **Custom Setup** screen should now look like this:
+   
+   ![alt text](https://cloud.githubusercontent.com/assets/8493408/4581431/ef312324-4fdf-11e4-963a-d03192c9dc56.png)
