@@ -111,3 +111,10 @@ The OpenClinica software is written in the Java programming language, so you mus
    
     OpenJDK successfully installed on your system
    
+## C. <a name="A3"></a>Install PostgreSQL Database
+
+The OpenClinica software uses the PostgreSQL relational database management system.  Complete these instructions to install PostgreSQL.
+
+1. From **install** file **Run** postgresql-11.11-2-windows-x64.exe
+
+2. 
