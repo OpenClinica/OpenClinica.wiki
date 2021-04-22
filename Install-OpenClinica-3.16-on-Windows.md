@@ -69,4 +69,15 @@ New installations require the following software dependencies, all of which are 
 
 From one of the following website, download the install.zip file for softwares and OpenClinica 3.16 war files
 
-[OC Dev website](https://dev.openclinica.com/oc/software/xxx):
+[OC Dev website](https://dev.openclinica.com/oc/software/xxx/):
+
+## B. <a name="A2"></a>Install AdoptOpenJDK
+
+The OpenClinica software is written in the Java programming language, so you must have Java installed on your system in order to run the OpenClinica application. Follow these instructions to install Java:
+
+1. OpenClinica 3.16 is designed to run on a OpenJDK 8 (LTS) platform. To avoid conflicts with other versions of Java, clear out any other Java installations on the system. Select **Start > Control Panel > Add Remove Programs**, then remove any Java JREs and SDKs.
+
+2. Unzip the install.zip file
+
+3. 
+
