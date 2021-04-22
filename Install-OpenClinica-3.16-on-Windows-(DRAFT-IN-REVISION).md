@@ -66,7 +66,7 @@ New installations require the following software dependencies, all of which are 
 
 ##### Download install.zip file
 
-From one of the following website, download the install.zip file for softwares and OpenClinica 3.16 war files
+From one of the following website, download the install.zip file for softwares and OpenClinica 3.16 zip files
 
 [OC Dev website](https://dev.openclinica.com/oc/software/xxx/):
 
