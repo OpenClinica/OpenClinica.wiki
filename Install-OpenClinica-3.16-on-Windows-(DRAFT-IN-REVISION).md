@@ -196,7 +196,7 @@ The OpenClinica software uses the PostgreSQL relational database management syst
 
 10. Edit the **Destination Folder** to be `C:\Program Files\Apache Software Foundation\Tomcat 9.0` The screen should look like this:
 
-   <img width="498" alt="tomcat location" src="https://user-images.githubusercontent.com/70550630/115781782-dd620380-a388-11eb-9ba7-7ea5c23e04b1.png">
+    <img width="498" alt="tomcat location" src="https://user-images.githubusercontent.com/70550630/115781782-dd620380-a388-11eb-9ba7-7ea5c23e04b1.png">
 
 11. Click **Install** to start the installation.
 
