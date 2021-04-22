@@ -62,8 +62,8 @@ Your Windows operating system must be configured to show file extensions by defa
 New installations require the following software dependencies, all of which are open source. These installation instructions walk through the process of downloading, installing, and configuring them for use with OpenClinica.
 
 - OpenJDK 8 (LTS)  (**Note:** Java frequently changes its naming conventions.)
-- Tomcat 9.0.45
-- PostgreSQL 11.11
+- Tomcat 9
+- PostgreSQL 11
 
 ##### Download install.zip file
 
