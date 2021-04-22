@@ -166,3 +166,28 @@ The OpenClinica software uses the PostgreSQL relational database management syst
    
 2. From **downloads folder**  **Run** apache-tomcat-9.xx.exe.
 
+3. When the **Open File - Security Warning message** displays, click **Yes**
+
+4. On the **Welcome** screen of the Apache Tomcat Setup Installation Wizard, click **Next**.
+
+   The **License Agreement** screen displays.
+
+5. Click **I Agree** to accept the agreement.
+
+   The **Choose Components** screen displays.
+
+6. Click **Next** to accept the default values.
+
+   The **Configuration** screen displays.
+
+7. Click **Next** to accept the default values.
+
+   The **Java Virtual Machine** screen displays.
+
+8. Click ..., then select the path you installed the AdoptOpenJDK into:'C:\Program Files\AdoptOpenJDK\jdk-8.0.292.10-hotspot\'
+
+   The screen now should look like this:
+
+   <img width="498" alt="Tomcat" src="https://user-images.githubusercontent.com/70550630/115781303-35e4d100-a388-11eb-90dc-e334498a73f9.png">
+
+
