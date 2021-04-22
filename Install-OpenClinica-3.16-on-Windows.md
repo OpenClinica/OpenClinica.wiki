@@ -147,4 +147,11 @@ The OpenClinica software uses the PostgreSQL relational database management syst
 
 10. Click **Next** to accept Ready to Install
 
- 
+11. Click **Finish**
+
+12. Click **Cancel** from Stack Builder 4.2.1 display
+
+## D. <a name="A4"></a>Install Tomcat
+
+1. From **install** file **Run** apache-tomcat-9.0.45.exe.
+
