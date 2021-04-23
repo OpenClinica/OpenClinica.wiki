@@ -174,7 +174,7 @@ The OpenClinica software uses the PostgreSQL relational database management syst
 
    The **Java Virtual Machine** screen displays.
 
-8. Click ..., then select the path you installed the AdoptOpenJDK into:'C:\Program Files\AdoptOpenJDK\jdk-8.0.292.10-hotspot\'
+8. Click ..., then select the path you installed the AdoptOpenJDK into:`C:\Program Files\AdoptOpenJDK\jdk-8.0.292.10-hotspot\`
 
    The screen now should look like this:
 
