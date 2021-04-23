@@ -227,7 +227,7 @@ Start Tomcat using any one of these methods:
 
 ##### Download OpenClinica-3.16.zip file
 
-From one of the following website, download the install.zip file for softwares and OpenClinica 3.16 zip files
+From one of the following website, download the OpenClinica-3.16 zip file
 
 [OC Distros website](https://distros.openclinica.com/OpenSource-3.16/OpenClinica-3.16.zip):
 
