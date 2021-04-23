@@ -1,4 +1,4 @@
-# ## ### These installation instructions have been verified on the following Windows operating systems versions:
+###### These installation instructions have been verified on the following Windows operating systems versions:
 
 * Windows Server 2012
 * Windows Server 2019
