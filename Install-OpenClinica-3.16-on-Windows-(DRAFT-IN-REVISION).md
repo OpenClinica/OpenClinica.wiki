@@ -154,7 +154,7 @@ The OpenClinica software uses the PostgreSQL relational database management syst
 
    **Note** Install 32-bit/64-bit Windows Service Installer from above link
    
-2. From **downloads folder**  **Run** apache-tomcat-9.xx.exe.
+2. From **downloads folder**  **Run** apache-tomcat-9.x.exe.
 
 3. When the **Open File - Security Warning message** displays, click **Yes**
 
@@ -229,7 +229,7 @@ Start Tomcat using any one of these methods:
 
 From one of the following website, download the OpenClinica-3.16 zip file
 
-[OC Distros website](https://distros.openclinica.com/OpenSource-3.16/OpenClinica-3.16.zip):
+[OpenClinica Distros website](https://distros.openclinica.com/OpenSource-3.16/OpenClinica-3.16.zip):
 
 1. From downloads **extract** OpenClinica-3.16.zip file
    
