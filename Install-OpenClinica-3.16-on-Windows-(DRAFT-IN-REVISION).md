@@ -336,7 +336,7 @@ Complete these instructions to setup PostgreSQL database.
 
 ## H. <a name="A8"></a>Configure Tomcat to Work with OpenClinica and (if installed) OpenClinica Web Services
 
-1. Select **Start>All Programs > Apache Tomcat 7.0 > Configure Tomcat**.
+1. Select **Start>All Programs > Apache Tomcat 9.0 > Configure Tomcat**.
 
    The **Apache Tomcat 7** Properties window opens.
 
