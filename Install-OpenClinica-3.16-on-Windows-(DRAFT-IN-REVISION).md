@@ -235,7 +235,7 @@ From one of the following website, download the OpenClinica-3.16 zip file
    
    The **Extraction Wizard** opens.
 
-2. Copy Tomcat 9.0 folder to 'C:\Program Files\Apache Software Foundation'
+2. Copy Tomcat 9.0 folder to `C:\Program Files\Apache Software Foundation`
    
    Overwrite Tomcat 9.0 folder
 
@@ -247,35 +247,35 @@ From one of the following website, download the OpenClinica-3.16 zip file
    
    Default configuration should like this 
    
-   dbType=postgres
+   `dbType=postgres`
    
-   dbUser=clinica
+   `dbUser=clinica`
    
-   dbPass=openclinica
+   `dbPass=openclinica`
    
-   db=openclinica
+   `db=openclinica`
    
-   dbPort=5432
+   `dbPort=5432`
    
-   dbHost=localhost
+   `dbHost=localhost`
 
-5. Follow same steps also for OpenClinica-ws 'C:\Program Files\Apache Software Foundation\Tomcat 9.0\webapps\OpenClinica-ws\WEB-INF\classes'
+5. Follow same steps also for OpenClinica-ws `C:\Program Files\Apache Software Foundation\Tomcat 9.0\webapps\OpenClinica-ws\WEB-INF\classes`
 
    Open **datainfo.propreties** file
    
    Default configuration should like this 
    
-   dbType=postgres
+   `dbType=postgres`
    
-   dbUser=clinica
+   `dbUser=clinica`
    
-   dbPass=openclinica
+   `dbPass=openclinica`
    
-   db=openclinica
+   `db=openclinica`
    
-   dbPort=5432
+   `dbPort=5432`
    
-   dbHost=localhost
+   `dbHost=localhost`
 
 ## G. <a name="A7"></a>Set Up the PostgreSQL Database
 
@@ -330,7 +330,7 @@ Complete these instructions to setup PostgreSQL database.
 
   e. In the **Login Role** for clinica box that displays, go to **Definition** enter the new password , then click **OK**.
    
-   **Note** Password should be same as datainfo.propreties. If you want to use different password please update **dbPass=openclinica** in datainfo.propreties for OpenClinica and OpenClinica-ws 
+   **Note** Password should be same as `datainfo.propreties`. If you want to use different password please update **dbPass=openclinica** in `datainfo.propreties` for OpenClinica and OpenClinica-ws 
 
    Record the password for future use.
 
