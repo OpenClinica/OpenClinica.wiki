@@ -253,10 +253,149 @@ From one of the following website, download the install.zip file for softwares a
    Default configuration should like this 
    
    dbType=postgres
+   
    dbUser=clinica
+   
    dbPass=openclinica
+   
    db=openclinica
+   
    dbPort=5432
+   
    dbHost=localhost
 
+5. Follow same steps also for OpenClinica-ws 'C:\Program Files\Apache Software Foundation\Tomcat 9.0\webapps\OpenClinica-ws\WEB-INF\classes'
+
+   Open **datainfo.propreties** file
+   
+   Default configuration should like this 
+   
+   dbType=postgres
+   
+   dbUser=clinica
+   
+   dbPass=openclinica
+   
+   db=openclinica
+   
+   dbPort=5432
+   
+   dbHost=localhost
+
+## G. <a name="A7"></a>Set Up the PostgreSQL Database
+
+Complete these instructions to setup PostgreSQL database.
+
+1. Open PgAdmin 4v4
+
+2. The **pgAdminIII** window opens. Right-click the PostgreSQL 11 (localhost:5432) icon, and select **Connect**, as shown here:
+
+   <img width="820" alt="Screen Shot 2021-04-23 at 9 48 22 AM" src="https://user-images.githubusercontent.com/70550630/115888304-c53dc300-a420-11eb-8f89-6d36395e375b.png">
+
+3. Log in to the database server using the password you set up during the PostgreSQL installation.
+
+4. Create the database openclinica and the database user clinica, which OpenClinica uses to connect to the database:
+  1. Expand the databases, and select **postgreSQL**.
+  
+  2. Select **Tools > Query** tool.
+   
+    The **Query** window opens.
+
+  3. In the **SQL Editor** box, delete all the text.
+
+  4. In the **SQL Editor** box, type the following:
+
+    `CREATE ROLE clinica LOGIN ENCRYPTED PASSWORD 'clinica' SUPERUSER NOINHERIT NOCREATEDB NOCREATEROLE;`
+
+  4. Select **Query > Execute**, which runs the SQL query.
+
+    When the query completes, a message displays in the History window.
+
+  5. In the **SQL Editor** box, delete all the text.
+
+  6. In the **SQL Editor** box, type the following:
+
+    `CREATE DATABASE openclinica WITH ENCODING='UTF8' OWNER=clinica;`
+
+  7. Select **Query > Execute**.
+
+    When the query completes, a message displays in the **History** window.
+
+  8. Close the **Query** window, and click **No** when prompted to save changes.
+
+5. The database password is set to ***clinica*** by default, which is not a secure password. Change the password as follows:
+
+  a. In the **pgAdmin4** window, expand and select **Login Roles**.
+
+  b. Select **View > Refresh**.
+
+  c. The clinica database user is listed.
+
+  d. Right-click the clinica user account and select **Properties**.
+
+  e. In the **Login Role** for clinica box that displays, go to **Definition** enter the new password , then click **OK**.
+   
+   **Note** Password should be same as datainfo.propreties. If you want to use different password please update **dbPass=openclinica** in datainfo.propreties for OpenClinica and OpenClinica-ws 
+
+   Record the password for future use.
+
+## H. <a name="A8"></a>Configure Tomcat to Work with OpenClinica and (if installed) OpenClinica Web Services
+
+1. Select **Start>All Programs > Apache Tomcat 7.0 > Configure Tomcat**.
+
+   The **Apache Tomcat 7** Properties window opens.
+
+2. Please click the **Java Options** tab described in the ***Configure Tomcat*** section and add the following 
+   
+   `-XX:+UseParallelGC` 
+
+   `-XX:ParallelGCThreads=n`
+
+   `-XX:MaxPermSize=1040`
+
+   `-XX:+CMSClassUnloadingEnabled`
+
+   On Java Console set Maximum Pool Size to 2560.
+
+   Please note that the minimum RAM requirement is 1280 MB of memory for these settings, so the CPU is expected to have much higher RAM available.
+
+   `n` is the number of cores of your CPU.  There should be no spaces before or after each entry. Each entry should be on a new line. The MaxPermSize value depends on the number of .war files that you are deploying. For instance, if you deploy web and web services, XX:MaxPermSize should be set to 360m. 
+ 
+   `-XX:ParallelGCThreads` = # of cores of your CPU, as long as the number of processors on your CPU are lesser than 8.
+
+   This setting is based upon the number of war files deployed. The web war needs a 180m of PermGen and the ws war needs a 90m of PermGen memory settings.
+
+3. The window should now look like this:
+
+   <img width="412" alt="Screen Shot 2021-04-23 at 10 03 45 AM" src="https://user-images.githubusercontent.com/70550630/115889216-c02d4380-a421-11eb-9b55-32b81219a80c.png">
+
+4. Click **Apply**, which completes the configuration of Tomcat.
+
+5. Start Tomcat:
+
+  a. Click the **General** tab.
+
+  b. On the **General** page, click **Start**.
+
+6. In about five minutes, Tomcat will be fully started. Verify it is fully started by opening the file 
+
+   `c:\oc\tomcat\logs\tomcat7-stderr.current date.out`, and looking for this line:
+ 
+   `INFO: Server Startup in XXXXX ms`
+
+## J. <a name="A10"></a>Verify the Installation
+
+At this point, Java, Tomcat, PostgreSQL, and OpenClinica are installed and set up. Verify the installation was successful by following these steps:
+
+1. Restart Tomcat
+
+2. Open a web browser and access OpenClinica at the following URL:
+
+   `[http://localhost:8080/OpenClinica](http://localhost:8080/OpenClinica)`
+
+   (The port number may be different if you changed the configuration of your Tomcat instance that is running OpenClinica.)  The OpenClinica Login page should display.
+
+3. Log in to OpenClinica using the default user name ***root*** and password ***12345678***. You will be forced to change the password for the user "root" to a secure password.  
+
+4. The user ***root*** is assigned to a default Study named ***Default***. Create a user account for yourself, with the User Type set to ***technical administrator*** and the User Role set to Data Manager.
 
