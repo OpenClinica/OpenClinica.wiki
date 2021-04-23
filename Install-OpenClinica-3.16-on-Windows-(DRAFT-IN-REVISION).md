@@ -386,7 +386,7 @@ At this point, Java, Tomcat, PostgreSQL, and OpenClinica are installed and set u
 
 2. Open a web browser and access OpenClinica at the following URL:
 
-   `[http://localhost:8080/OpenClinica](http://localhost:8080/OpenClinica)`
+   `[http://localhost:8080/OpenClinica]  (http://localhost:8080/OpenClinica)`
 
    (The port number may be different if you changed the configuration of your Tomcat instance that is running OpenClinica.)  The OpenClinica Login page should display.
 
