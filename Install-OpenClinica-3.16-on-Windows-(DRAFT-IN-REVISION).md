@@ -230,8 +230,33 @@ Start Tomcat using any one of these methods:
 
 ## F. <a name="A6"></a>Install OpenClinica Package
 
-##### Download install.zip file
+##### Download OpenClinica-3.16.zip file
 
 From one of the following website, download the install.zip file for softwares and OpenClinica 3.16 zip files
 
 [OC Dev website](https://dev.openclinica.com/oc/software/xxx/):
+
+1. From downloads **extract** OpenClinica-3.16.zip file
+   
+   The **Extraction Wizard** opens.
+
+2. Copy Tomcat 9.0 folder to 'C:\Program Files\Apache Software Foundation'
+   
+   Overwrite Tomcat 9.0 folder
+
+3. There will be openclinica folders in new Tomcat 9.0 folder
+
+4. Open this folder 'C:\Program Files\Apache Software Foundation\Tomcat 9.0\webapps\OpenClinica\WEB-INF\classes' 
+   
+   Open **datainfo.propreties** file
+   
+   Default configuration should like this 
+   
+   dbType=postgres
+   dbUser=clinica
+   dbPass=openclinica
+   db=openclinica
+   dbPort=5432
+   dbHost=localhost
+
+
