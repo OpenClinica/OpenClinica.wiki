@@ -33,11 +33,6 @@ Use the following process to acquire, install, and configure OpenClinica and its
 
 **J.** [Verify the Installation](#A10)
 
-**K.** [Install OpenClinica Web Services Package](#A11)
-
-**L.** [Configure OpenClinica Web Services](#A12)
-
-**M.** [Verify the Installation of OpenClinica Web Services](#A13)
 
 After completing the OpenClinica installation, see the Overview of OpenClinica for instructions to start using the application. A good first step is to define one or more users (especially a Study Director), and then build a Study.
 
