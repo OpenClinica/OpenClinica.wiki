@@ -70,7 +70,7 @@ The OpenClinica software is written in the Java programming language, so you mus
    
    [from here](https://adoptopenjdk.net/?variant=openjdk8&jvmVariant=hotspot)
 
-3. From **downloads folder**  **Run** OpenJDK8U-jdk_x64_windows_hotspot_xxx.msi
+3. From **downloads folder**  **Run** OpenJDK8U-jdk_x64_windows_hotspot_x.msi
 
 4. The **Open File - Security Warning** message displays.
 
@@ -110,7 +110,7 @@ The OpenClinica software uses the PostgreSQL relational database management syst
    
    [from here](https://www.enterprisedb.com/postgresql-tutorial-resources-training?cid=55)
 
-2. From **downloads folder**  **Run** postgresql-11.xx-windows-x64.exe.
+2. From **downloads folder**  **Run** postgresql-11.x-windows-x64.exe.
 
 3. The **Open File Security Warning** message displays.
    
