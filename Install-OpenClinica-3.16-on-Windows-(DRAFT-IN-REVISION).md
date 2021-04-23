@@ -1,4 +1,4 @@
-These installation instructions have been verified on the following Windows operating systems versions:
+# ## ### These installation instructions have been verified on the following Windows operating systems versions:
 
 * Windows Server 2012
 * Windows Server 2019
@@ -241,7 +241,7 @@ From one of the following website, download the OpenClinica-3.16 zip file
 
 3. There will be openclinica folders in new Tomcat 9.0 folder
 
-4. Open this folder 'C:\Program Files\Apache Software Foundation\Tomcat 9.0\webapps\OpenClinica\WEB-INF\classes' 
+4. Open this folder `C:\Program Files\Apache Software Foundation\Tomcat 9.0\webapps\OpenClinica\WEB-INF\classes` 
    
    Open **datainfo.propreties** file
    
@@ -283,7 +283,7 @@ Complete these instructions to setup PostgreSQL database.
 
 1. Open PgAdmin 4v4
 
-2. The **pgAdminIII** window opens. Right-click the PostgreSQL 11 (localhost:5432) icon, and select **Connect**, as shown here:
+2. The **pgAdmin4** window opens. Right-click the PostgreSQL 11 (localhost:5432) icon, and select **Connect**, as shown here:
 
    <img width="820" alt="Screen Shot 2021-04-23 at 9 48 22 AM" src="https://user-images.githubusercontent.com/70550630/115888304-c53dc300-a420-11eb-8f89-6d36395e375b.png">
 
